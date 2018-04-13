@@ -1,5 +1,5 @@
 # SKA fasta
-The fasta subcommand creates a [split kmer file|split kmer files] from one or more fasta files.
+The fasta subcommand creates a [[split kmer file|split kmer files]] from one or more fasta files.
 
 ## Usage
 ```
