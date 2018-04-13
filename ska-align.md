@@ -1,5 +1,5 @@
 # SKA align
-
+The align subcommand allow reference-free alignment of split kmer files.
 
 ## Usage
 ```
