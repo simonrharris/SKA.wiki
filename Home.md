@@ -5,7 +5,24 @@ SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and small, haploid eukar
 
 Compared with most read-mapping or assembly-based approaches for identifying genomic variation, SKA is fast, memory efficient (for good quality data from small genomes) and requires relatively little disk space. It also provides an accurate reference-free alignment approach for closely-related bacterial genomes that could aid outbreak investigations where no close reference genome is available. SKA relies on no dependencies other than gnu make and a version of g++ which supports C++11.
 
+## Installation
+
+Please see the [readme](https://github.com/simonrharris/SKA) from the SKA github repository for installation instructions.
+
+## Synopsis
+Create split kmer files for a set of paired fastq files for a number of DNA samples
+```
+ska fastq -o sample1.kmers sample1_1.fastq.gz sample1_2.fastq.gz
+ska fastq -o sample2.kmers sample2_1.fastq.gz sample3_2.fastq.gz
+ska fastq -o sample3.kmers sample2_1.fastq.gz sample3_2.fastq.gz
+```
+Print a brief summary of the kmer files to check that they are consistent with the species you were sequencing
+```
+ska summary sample1.kmers sample2.kmers sample2.kmers
+```
+
 ## Subcommands
+
 SKA includes several subcommands to carry out a number of different analysis tasks.
 * [[align|ska align]]: Create a reference-free alignment of a set of split kmer files
 * [[compare|ska compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
@@ -14,7 +31,3 @@ SKA includes several subcommands to carry out a number of different analysis tas
 * [[map|ska map]]: Align a set of split kmer files against a reference fasta file
 * [[summary|ska summary]]: Print some summary statistics for a set of split kmer files
 * [[weed|ska weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding spit kmers that match mobile genetic elements, contaminants or adaptor sequences
-
-## Installation
-
-Please see the [readme](https://github.com/simonrharris/SKA) from the SKA github repository for installation instructions.
