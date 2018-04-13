@@ -1,5 +1,5 @@
 # Split kmer files
-Coming soon!
+Under construction!
 
 ##What is a split kmer?
 A split kmer is simply two kmers separated by a single base. Searching for exact matches is extremely fast. Searching for split kmers retains this speed, but allows variation in the middle base. Therefore, single nucleotide polymorphisms can be quickly identified between files in cases where the flanking kmers are conserved.
