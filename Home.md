@@ -44,7 +44,8 @@ ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.w
 ```
 
 ## Speed (timings based on a 3.5 GHz Intel Core i7 iMac Pro)
-Creation of split kmers files from fasta files takes a few seconds for bacterial genomes:
+
+###Creating split kmer file from fasta files
 
 Species | Accession Number | Number of Contigs | Genome Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
