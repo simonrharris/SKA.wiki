@@ -43,6 +43,18 @@ Align the weeded kmer files against the reference genome
 ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
 ```
 
+## Speed (timings based on a 3.5 GHz Intel Core i7 iMac Pro)
+Creation of split kmers files from fasta files takes a few seconds for bacterial genomes:
+Species | Accession Number | Number of Contigs | Genome Length | Time Taken
+------- |---------------- | ----------------- | ------------- | ----------
+Staphylococcus aureus | HE681097 | 1 | 2832299 | 2.93064s
+Campylobacter jejuni | GCA_001879185.1 | 16 | 1629708 | 1.73082s
+
+
+## Memory usage
+
+## File sizes
+
 ## Subcommands
 
 SKA includes several subcommands to carry out a number of different analysis tasks.
