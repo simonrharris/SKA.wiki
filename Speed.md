@@ -12,6 +12,6 @@ Species | Accession Number | Number of Contigs | Genome Length | Time Taken
 
 Species | Accession Number | Number of reads | Time Taken
 ------- |----------------- | --------------- | ----------
-*Staphylococcus aureus* | ERR070043 | 1114752 | 29.5417
+*Staphylococcus aureus* | ERR070043 | 1114752 | 29.5417s
 *Campylobacter jejuni* | SRR1993270 | 4401384 | 129.735s
 *Escherichia coli* | SRR1609861 | 1039480 | 69.8486s
