@@ -3,9 +3,14 @@ The fasta subcommand creates a [[split kmer file|split kmer files]] from one or 
 
 ## Usage
 ```
-ska compare [options] <subject split kmer files>
+ska fasta [options] <fasta files>
 
 Options:
 -h		Print this help
--q		Query split kmer file
+-k <float>	Split Kmer size. The kmer used for searches will be twice 
+		this length, with the variable base in the middle. e.g. a 
+		kmer of 15 will search for 31 base matches with the middle 
+		base being allowed to vary. Must be divisible by 3. 
+		[Default = 15]
+-o		Output file name [Default = fasta.kmers]
 ```
