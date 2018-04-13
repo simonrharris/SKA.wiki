@@ -1,14 +1,20 @@
-# SKA align
-The align subcommand allows reference-free alignment of split kmer files.
+# SKA map
+The map subcommand allows alignment of split kmer files to a reference fasta file. The output file will be a fasta file containing one or more sequences of the same length as the concatenated sequences in the reference fasta file. This allows split kmer files to be mapped either individually or in sets and then concatenated to form a multiple sequence alignment.
+By default the reference sequence is not included in the output file, but it can be included using the -i flag.
 
 ## Usage
 ```
-ska align [options] <split kmer files>
+ska map [options] <split kmer files>
 
 Options:
 -h		Print this help
--o		Output file name [Default = reference_free.aln]
--p <float>	Minimum proportion of isolates required to possess a split 
-		kmer for that kmer to be included in the alignment. 
-		[Default = 0.1]
+-k <float>	Split Kmer size. The kmer used for searches will be twice 
+		this length, with the variable base in the middle. e.g. a 
+		kmer of 15 will search for 31 base matches with the middle 
+		base being allowed to vary. Must be divisible by 3. 
+		Must be the same value used to create the kmer files [Default = 15]
+-i		Include reference sequence in alignment
+-m		Map bases to repeats rather than making them N
+-o		Output file name [Default = mappedkmers.aln]
+-r		Reference fasta file name [Required]
 ```
