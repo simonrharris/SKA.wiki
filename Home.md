@@ -20,6 +20,28 @@ Print a brief summary of the kmer files to check that they are consistent with t
 ```
 ska summary sample1.kmers sample2.kmers sample2.kmers
 ```
+Compare split kmers in sample 1 with those in samples 2 and 3
+```
+ska compare -q sample1.kmers sample2.kmers sample2.kmers
+```
+Produce a reference-free alignment of split kmers from the three samples
+```
+ska align -o reference_free.aln sample1.kmers sample2.kmers sample2.kmers
+```
+Create a split kmer file for mobile elements from a reference genome
+```
+ska fasta -o MGE.kmers MGE.fasta
+```
+Weed out the MGE split kmers from each of the sample split kmer files
+```
+ska weed -o sample1.kmers.weeded sample1_1.kmers
+ska weed -o sample2.kmers.weeded sample2_1.kmers
+ska weed -o sample3.kmers.weeded sample2_1.kmers
+```
+Align the weeded kmer files against the reference genome
+```
+ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
+```
 
 ## Subcommands
 
