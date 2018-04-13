@@ -2,7 +2,11 @@
 The summary subcommand prints some summary statistics for a set of [[split kmer files|split kmer files]].
 
 ## Output columns
-| File | The name of the split kmer file being summarised |
+
+Column | Description
+------ | ------------------------------------------------
+File   | The name of the split kmer file being summarised
+
 * Kmer size: The split kmer size used to create the file
 * Total kmers: Total number of distinct kmers in the file
 * As: Number of split kmers with an A as the middle base
