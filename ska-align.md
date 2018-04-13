@@ -11,4 +11,4 @@ Options:
 -p <float>	Minimum proportion of isolates required to possess a split 
 		kmer for that kmer to be included in the alignment. 
 		[Default = 0.1]
-``
+```
