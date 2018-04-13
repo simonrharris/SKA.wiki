@@ -13,8 +13,8 @@ Please see the [readme](https://github.com/simonrharris/SKA) from the SKA github
 Create split kmer files for a set of paired fastq files for a number of DNA samples
 ```
 ska fastq -o sample1.kmers sample1_1.fastq.gz sample1_2.fastq.gz
-ska fastq -o sample2.kmers sample2_1.fastq.gz sample3_2.fastq.gz
-ska fastq -o sample3.kmers sample2_1.fastq.gz sample3_2.fastq.gz
+ska fastq -o sample2.kmers sample2_1.fastq.gz sample2_2.fastq.gz
+ska fastq -o sample3.kmers sample3_1.fastq.gz sample3_2.fastq.gz
 ```
 Print a brief summary of the kmer files to check that they are consistent with the species you were sequencing
 ```
@@ -36,7 +36,7 @@ Weed out the MGE split kmers from each of the sample split kmer files
 ```
 ska weed -o sample1.kmers.weeded sample1_1.kmers
 ska weed -o sample2.kmers.weeded sample2_1.kmers
-ska weed -o sample3.kmers.weeded sample2_1.kmers
+ska weed -o sample3.kmers.weeded sample3_1.kmers
 ```
 Align the weeded kmer files against the reference genome
 ```
