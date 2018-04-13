@@ -1,4 +1,4 @@
-## Speed ### (timings based on a 3.5 GHz Intel Core i7 iMac Pro)
+## Speed (timings based on a 3.5 GHz Intel Core i7 iMac Pro)
 
 ### Creating split kmer file from fasta files
 
