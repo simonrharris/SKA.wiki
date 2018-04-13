@@ -6,12 +6,12 @@ SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and small, haploid eukar
 ## Subcommands
 SKA includes several subcommands to carry out a number of different analysis tasks.
 * [[align|ska align]]: Create a reference-free alignment of a set of split kmer files
-* [[compare|compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
-* [[fasta|fasta]]: Create a split kmer file from a fasta file
-* [[fastq|fastq]]: Create a split kmer file from one or two fastq files
-* [[map|map]]: Align a set of split kmer files against a reference fasta file
-* [[summary|summary]]: Print some summary statistics for a set of split kmer files
-* [[weed|weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding spit kmers that match mobile genetic elements, contaminants or adaptor sequences
+* [[compare|ska compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
+* [[fasta|ska fasta]]: Create a split kmer file from a fasta file
+* [[fastq|ska fastq]]: Create a split kmer file from one or two fastq files
+* [[map|ska map]]: Align a set of split kmer files against a reference fasta file
+* [[summary|ska summary]]: Print some summary statistics for a set of split kmer files
+* [[weed|ska weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding spit kmers that match mobile genetic elements, contaminants or adaptor sequences
 
 ## Installation
 
