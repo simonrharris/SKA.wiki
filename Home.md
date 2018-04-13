@@ -5,7 +5,7 @@ SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and small, haploid eukar
 
 ## Subcommands
 SKA includes several subcommands to carry out a number of different analysis tasks.
-* [[align|align]]: Create a reference-free alignment of a set of split kmer files
+* [[align|ska align]]: Create a reference-free alignment of a set of split kmer files
 * [[compare|compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
 * [[fasta|fasta]]: Create a split kmer file from a fasta file
 * [[fastq|fastq]]: Create a split kmer file from one or two fastq files
