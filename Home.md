@@ -16,7 +16,7 @@ ska fastq -o sample1.kmers sample1_1.fastq.gz sample1_2.fastq.gz
 ska fastq -o sample2.kmers sample2_1.fastq.gz sample2_2.fastq.gz
 ska fastq -o sample3.kmers sample3_1.fastq.gz sample3_2.fastq.gz
 ```
-Print a brief summary of the kmer files to check that they are consistent with the species you were sequencing
+Print a brief summary of the split kmer files to check that they are consistent with the species you were sequencing
 ```
 ska summary sample1.kmers sample2.kmers sample3.kmers
 ```
