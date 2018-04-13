@@ -8,7 +8,7 @@ Species | Accession Number | Number of Contigs | Genome Length | Time Taken
 *Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 1.73082s
 *Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 6.11423s
 
-### Creating split kmer files from fasta files
+### Creating split kmer files from fastq files
 
 Species | Accession Number | Number of reads | Time Taken
 ------- |----------------- | --------------- | ----------
