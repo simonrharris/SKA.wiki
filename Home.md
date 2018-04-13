@@ -18,15 +18,15 @@ ska fastq -o sample3.kmers sample3_1.fastq.gz sample3_2.fastq.gz
 ```
 Print a brief summary of the kmer files to check that they are consistent with the species you were sequencing
 ```
-ska summary sample1.kmers sample2.kmers sample2.kmers
+ska summary sample1.kmers sample2.kmers sample3.kmers
 ```
 Compare split kmers in sample 1 with those in samples 2 and 3
 ```
-ska compare -q sample1.kmers sample2.kmers sample2.kmers
+ska compare -q sample1.kmers sample2.kmers sample3.kmers
 ```
 Produce a reference-free alignment of split kmers from the three samples
 ```
-ska align -o reference_free.aln sample1.kmers sample2.kmers sample2.kmers
+ska align -o reference_free.aln sample1.kmers sample2.kmers sample3.kmers
 ```
 Create a split kmer file for mobile elements from a reference genome
 ```
