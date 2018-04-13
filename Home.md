@@ -3,7 +3,7 @@
 
 SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and small, haploid eukaryotic) DNA sequence analysis using split kmers. A split kmer is a pair of kmers in a DNA sequence that are separated by a single base. Split kmers allow rapid comparison and alignment of conserved, small genomes. SKA can produce split kmer files from fasta format assemblies or directly from fastq format read sequences, align them with or without a reference sequence and provide various comparison and summary statistics. Currently all testing has been carried out on high-quality Illumina read data, so results for other platforms may vary.
 
-Compared with most read-mapping or assembly-based approaches for identifying genomic variation, SKA is simple to use, fast, memory efficient (for good quality data from small genomes) and requires relatively little disk space. It also provides an accurate reference-free alignment approach for closely-related bacterial genomes that could aid outbreak investigations where no close reference genome is available. SKA relies on no dependencies other than gnu make and a version of g++ which supports C++11.
+Compared with most read-mapping or assembly-based approaches for identifying genomic variation, SKA is simple to use, [[fast|Speed]], [[memory efficient||Memory usage]] (for good quality data from small genomes) and requires relatively little [[disk space|File Sizes]]. It also provides an accurate reference-free alignment approach for closely-related bacterial genomes that could aid outbreak investigations where no close reference genome is available. SKA relies on no dependencies other than gnu make and a version of g++ which supports C++11.
 
 ## Installation
 
@@ -42,21 +42,6 @@ Align the weeded kmer files against the reference genome
 ```
 ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
 ```
-
-## Speed (timings based on a 3.5 GHz Intel Core i7 iMac Pro)
-
-### Creating split kmer file from fasta files
-
-Species | Accession Number | Number of Contigs | Genome Length | Time Taken
-------- |---------------- | ----------------- | ------------- | ----------
-*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 2.93064s
-*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 1.73082s
-*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 6.11423s
-
-
-## Memory usage
-
-## File sizes
 
 ## Subcommands
 
