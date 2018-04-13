@@ -3,7 +3,7 @@
 
 SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and small, haploid eukaryotic) DNA sequence analysis using split kmers. A split kmer is a pair of kmers in a DNA sequence that are separated by a single base. Split kmers allow rapid comparison and alignment of conserved, small genomes. SKA can produce split kmer files from fasta format assemblies or directly from fastq format read sequences, align them with or without a reference sequence and provide various comparison and summary statistics. Currently all testing has been carried out on high-quality Illumina read data, so results for other platforms may vary.
 
-Compared with most read-mapping or assembly-based approaches for identifying genomic variation, SKA is fast, memory efficient (for good quality data from small genomes) and requires relatively little disk space. It also provides an accurate reference-free alignment approach for closely-related bacterial genomes that could aid outbreak investigations where no close reference genome is available. SKA relies on no dependencies other than gnu make and a version of g++ which supports C++11.
+Compared with most read-mapping or assembly-based approaches for identifying genomic variation, SKA is simple to use, fast, memory efficient (for good quality data from small genomes) and requires relatively little disk space. It also provides an accurate reference-free alignment approach for closely-related bacterial genomes that could aid outbreak investigations where no close reference genome is available. SKA relies on no dependencies other than gnu make and a version of g++ which supports C++11.
 
 ## Installation
 
