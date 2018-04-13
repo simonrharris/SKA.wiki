@@ -1,6 +1,8 @@
 # SKA align
 The align subcommand allows reference-free alignment of split kmer files.
 
+Running the command creates an alignment of the middle bases of all split kmers that are present in at least a proportion of the split kmer files. This proportion is defined by the user using the -p option and must be between 0 and 1. It should be noted that allowing split kmers that are only found in few samples to be included in the alignment may lead to the addition of noise. However, being too stringent can lose some signal, particularly in datasets which are more diverse.
+
 ## Usage
 ```
 ska align [options] <split kmer files>
