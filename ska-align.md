@@ -1,4 +1,7 @@
-#Usage
+# SKA align
+
+
+## Usage
 ```
 ska align [options] <split kmer files>
 
