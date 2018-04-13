@@ -1,6 +1,20 @@
 # SKA compare
 The compare subcommand prints some comparison statistics of a query split kmer file against a set of subject split kmer files.
 
+## Output columns
+
+Column | Description
+------ | ------------------------------------------------
+Subject| The name of the split kmer subject file being compared to the query file
+Kmers unique to Query | Number of kmers found only in the query split kmer file
+Kmers unique to Subject | Number of kmers found only in the subject split kmer fi
+% kmers matching | Percentage of kmers that match between the two files
+SNPs | Number of SNPs between the middle bases of the matching split kmers
+%ID of matching kmers | Percentage of matching split kmers with a SNP
+Ns in Query | Number of split kmers with an N as the middle base in the query only
+Ns in Subject | Number of split kmers with an N as the middle base in the subject only
+Ns in both | Number of split kmers with an N as the middle base in both
+
 ## Usage
 ```
 ska compare [options] <subject split kmer files>
