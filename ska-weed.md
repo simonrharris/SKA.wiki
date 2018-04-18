@@ -5,10 +5,12 @@ When using the split kmer files for mapping against a reference, this approach c
 
 ## Usage
 ```
-ska weed [options] <split kmer file>
+ska weed [options] <split kmer files>
 
 Options:
+-f		File of split kmer file names. These will be added to or used as 
+		an alternative input to the list provided on the command line.
 -h		Print this help
+-i		Name of kmer file from which kmers will be removed [Required]
 -o		Output file name [Default = weeded.kmers]
--w		Name of kmer file containing kmers to weed [Required]
 ```
