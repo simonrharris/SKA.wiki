@@ -9,8 +9,11 @@ ska align [options] <split kmer files>
 
 Options:
 -h		Print this help
+-f		File of split kmer file names. These will be added to or 
+		used as an alternative input to the list provided on the 
+		command line.
 -o		Output file name [Default = reference_free.aln]
 -p <float>	Minimum proportion of isolates required to possess a split 
 		kmer for that kmer to be included in the alignment. 
-		[Default = 0.1]
+		[Default = 0.9]
 ```
