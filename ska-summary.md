@@ -21,8 +21,12 @@ The summary subcommand is useful for QC purposes. You would expect the number of
 
 ## Usage
 ```
-ska summary [options] <split kmer files>
+ska compare [options] <subject split kmer files>
 
 Options:
 -h		Print this help
+-f		File of split kmer file names. These will be added to or 
+		used as an alternative input to the list provided on the 
+		command line.
+-q		Query split kmer file
 ```
