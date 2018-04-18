@@ -52,4 +52,5 @@ SKA includes several subcommands to carry out a number of different analysis tas
 * [[fastq|ska fastq]]: Create a split kmer file from one or two fastq files
 * [[map|ska map]]: Align a set of split kmer files against a reference fasta file
 * [[summary|ska summary]]: Print some summary statistics for a set of split kmer files
+* [[unique|ska unique]]: Extract split kmers unique to a set of split kmer files
 * [[weed|ska weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding split kmers that match mobile genetic elements, contaminants or adaptor sequences
