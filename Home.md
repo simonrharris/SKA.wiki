@@ -45,9 +45,13 @@ Align the weeded kmer files against the reference genome
 ```
 ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
 ```
-Identify split kmers that are unique to samples 2 and 3 (assuming that they are mosre similar than either is to sample 1)
+Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1)
 ```
 ska unique -o unique.kmers -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
+```
+Quickly assess if new samples contains those unique kmers (i.e. seem to be related to samples 2 and 30)
+```
+ska compare -q unique.kmers sample4.kmers.weeded sample5.kmers.weeded sample6.kmers.weeded
 ```
 
 ## Subcommands
