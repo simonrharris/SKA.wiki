@@ -1,7 +1,23 @@
 # SKA distance
 The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based on a SNP and identity cutoffs.
 
+## Distance output columns
 
+Column | Description
+------ | ------------------------------------------------
+File 1 | The name of the first split kmer file being compared
+File 2 | The name of the first split kmer file being compared
+Matches | Number of split kmers found in both files where the middle base is an A, C, G or T and matches between files
+Mismatches | Number of split kmers found in only one of the files
+SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
+Ns | Number of split kmers found in both files where the middle base is an N in at least one of the files
+
+## Cluster output columns
+
+Column | Description
+------ | ---------------------------------------------
+File | The name of the split kmer file
+Cluster | An index for the cluster containing the file
 
 ## Usage
 ```
