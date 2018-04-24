@@ -1,5 +1,11 @@
 # SKA distance
-The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based user-defined SNP and identity cutoffs.
+The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based user-defined SNP and identity cutoffs. Distance and cluster output files will only be created if a file name is specified. At least one must be specified.
+
+## Clustering cutoffs
+The clustering method employed is very simple. files are clustered if they meet the requirements of both of the following two cutoffs
+1. If the number of SNPs between them is less than the SNP cutoff [Default = 20]
+and
+2. They meet the identity cutoff [Default = 0.9]. I.e. they share at least this proportion of the total number split kmers in the file with fewer kmers.
 
 ## Distance output columns
 
@@ -32,7 +38,7 @@ Options:
 		command line.
 -i <float>	Identity cutoff for defining clusters. Isolates will be 
 		clustered if they share at least this proportion of the 
-		kmers ot the isolate with fewer kmers and pass the SNP 
+		kmers of the isolate with fewer kmers and pass the SNP 
 		cutoff.
 -s <int>	SNP cutoff for defining clusters. Isolates will be clustered 
 		if they are separated by fewer than this number of SNPs and 
