@@ -4,17 +4,20 @@ By default the reference sequence is not included in the output file, but it can
 
 ## Usage
 ```
+ska map [options] <split kmer files>
+
+Options:
 -h		Print this help
--f		File of split kmer file names. These will be added to or 
+-f <file>	File of split kmer file names. These will be added to or 
 		used as an alternative input to the list provided on the 
 		command line.
--k <float>	Split Kmer size. The kmer used for searches will be twice 
+-k <int>	Split Kmer size. The kmer used for searches will be twice 
 		this length, with the variable base in the middle. e.g. a 
 		kmer of 15 will search for 31 base matches with the middle 
 		base being allowed to vary. Must be divisible by 3. 
 		Must be the same value used to create the kmer files [Default = 15]
 -i		Include reference sequence in alignment
 -m		Map bases to repeats rather than making them N
--o		Output file name [Default = mappedkmers.aln]
--r		Reference fasta file name [Required]
+-o <file>	Output file name [Default = mappedkmers.aln]
+-r <file>	Reference fasta file name [Required]
 ```
