@@ -48,6 +48,7 @@ ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.w
 SKA includes several subcommands to carry out a number of different analysis tasks.
 * [[align|ska align]]: Create a reference-free alignment of a set of split kmer files
 * [[compare|ska compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
+* [[distance|ska distance]]: Calculate pairwise distances and cluster isolates from a set of split kmer files
 * [[fasta|ska fasta]]: Create a split kmer file from a fasta file
 * [[fastq|ska fastq]]: Create a split kmer file from one or two fastq files
 * [[map|ska map]]: Align a set of split kmer files against a reference fasta file
