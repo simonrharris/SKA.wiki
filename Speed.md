@@ -11,5 +11,5 @@ Species | Accession Number | Number of Contigs | Genome Length | Time Taken
 ### Creating split kmer files from fastq files
 
 Species | Number of Paired Files | Total Number of Reads | Total Number of Bases | Total Time Taken | Mean Time Per Pair of Files
-------- |----------------- | --------------- | ----------
+----------------------- |----|-------------| ---------------| -------|-------
 *Staphylococcus aureus* | 65 | 104,584,914 | 14,499,545,426 | 5,940s | 91.39s
