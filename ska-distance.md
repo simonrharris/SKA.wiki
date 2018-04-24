@@ -1,5 +1,5 @@
 # SKA distance
-The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based on a SNP and identity cutoffs.
+The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based user-defined SNP and identity cutoffs.
 
 ## Distance output columns
 
