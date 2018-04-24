@@ -2,7 +2,7 @@
 The distance subcommand allows calculation of pairwise distances between split kmer files and clustering based user-defined SNP and identity cutoffs. Distance and cluster output files will only be created if a file name is specified. At least one must be specified.
 
 ## Clustering cutoffs
-The clustering method employed is very simple. files are clustered if they meet the requirements of both of the following two cutoffs
+The clustering method employed is very simple. files are clustered if they meet the requirements of both of the following
 1. If the number of SNPs between them is less than the SNP cutoff [Default = 20]
 and
 2. They meet the identity cutoff [Default = 0.9]. I.e. they share at least this proportion of the total number split kmers in the file with fewer kmers.
