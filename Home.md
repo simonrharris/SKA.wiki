@@ -47,11 +47,11 @@ ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.w
 ```
 Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1)
 ```
-ska unique -o unique.kmers -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
+ska unique -o unique.kmers -r reference.fasta sample1.kmers sample2.kmers sample3.kmers
 ```
 Quickly assess if new samples contains those unique kmers (i.e. seem to be related to samples 2 and 30)
 ```
-ska compare -q unique.kmers sample4.kmers.weeded sample5.kmers.weeded sample6.kmers.weeded
+ska compare -q unique.kmers sample4.kmers sample5.kmers sample6.kmers
 ```
 
 ## Subcommands
