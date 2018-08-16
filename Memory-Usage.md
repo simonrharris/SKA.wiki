@@ -2,11 +2,11 @@
 
 ### Creating split kmer files from fasta files
 
-&nbspSpecies | Accession Number | Number of Contigs | Genome Length | Memory Used
-&nbsp------- |---------------- | ----------------- | ------------- | ----------
-&nbsp*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 
-&nbsp*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 
-&nbsp*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 
+|Species | Accession Number | Number of Contigs | Genome Length | Memory Used
+|------- |---------------- | ----------------- | ------------- | ----------
+|*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 
+|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 
+|*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 
 
 ### Creating split kmer files from fastq files
 
