@@ -1,4 +1,4 @@
-##Usage
+## Usage
 ```
 ska fasta [options] <fasta files>
 
