@@ -1,5 +1,5 @@
 
-'''
+```
 ska fasta [options] <fasta files>
 
 Options:
@@ -12,4 +12,4 @@ Options:
 		kmer of 15 will search for 31 base matches with the middle
 		base being allowed to vary. Must be divisible by 3.
 		[Default = 15]
-'''
+```
