@@ -1,4 +1,5 @@
 ## Usage
+
 ```
 ska fasta [options] <fasta files>
 
