@@ -58,11 +58,17 @@ ska compare -q unique.kmers sample4.kmers sample5.kmers sample6.kmers
 
 SKA includes several subcommands to carry out a number of different analysis tasks.
 * [[align|ska align]]: Create a reference-free alignment of a set of split kmer files
+* [[alleles|ska alleles]]: Create a merged split kmer file for all sequenes in one or more multifasta files
+* [[annotate|ska annotate]]: Locate/annotate split kmers in a reference fasta/gff file
 * [[compare|ska compare]]: Print comparison statistics for a query split kmer file against a set of subject split kmer files
 * [[distance|ska distance]]: Calculate pairwise distances and cluster isolates from a set of split kmer files
-* [[fasta|ska fasta]]: Create a split kmer file from a fasta file
-* [[fastq|ska fastq]]: Create a split kmer file from one or two fastq files
-* [[map|ska map]]: Align a set of split kmer files against a reference fasta file
-* [[summary|ska summary]]: Print some summary statistics for a set of split kmer files
-* [[unique|ska unique]]: Extract split kmers unique to a set of split kmer files
+* [[fasta|ska fasta]]: Create a split kmer file from one or more fasta files
+* [[fastq|ska fastq]]: Create a split kmer file from one or more fastq files
+* [[info|ska info]]: Print some information about one or more kmer files
+* [[map|ska map]]: Align one or more split kmer files against a reference fasta file
+* [[merge|ska merge]]: Merge multiple split kmer files into a single file
+* [[summary|ska summary]]: Print some summary statistics for one or more split kmer files
+* [[type|ska type]]: Type split kmer files using a set of allele fasta files and a profile file
+* [[unique|ska unique]]: Extract split kmers that are unique to a subset of samples
+* [[version|ska version]]: Just print the version and citation for SKA
 * [[weed|ska weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding split kmers that match mobile genetic elements, contaminants or adaptor sequences
