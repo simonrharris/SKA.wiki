@@ -7,7 +7,8 @@ By default the reference sequence is not included in the output file, but it can
 ska map [options] <split kmer files>
 
 Options:
--h		Print this help
+-a <file>	Map all bases of kmers (Default = just map middle base).
+-h		Print this help.
 -f <file>	File of split kmer file names. These will be added to or 
 		used as an alternative input to the list provided on the 
 		command line.
@@ -15,9 +16,12 @@ Options:
 		this length, with the variable base in the middle. e.g. a 
 		kmer of 15 will search for 31 base matches with the middle 
 		base being allowed to vary. Must be divisible by 3. 
-		Must be the same value used to create the kmer files [Default = 15]
--i		Include reference sequence in alignment
--m		Map bases to repeats rather than making them N
--o <file>	Output file name [Default = mappedkmers.aln]
--r <file>	Reference fasta file name [Required]
+		Must be the same value used to create the kmer files. 
+		[Default = 15]
+-i		Include reference sequence in alignment.
+-m		Map bases to repeats rather than making them N.
+-o <file>	Output file prefix. [Default = mappedkmers]
+-r <file>	Reference fasta file name. [Required]
+-s <file>	File of sample names to include in the alignment.
+-v	Output variant only alignment. [Default = all sites]
 ```
