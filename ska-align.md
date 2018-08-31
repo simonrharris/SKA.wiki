@@ -8,12 +8,15 @@ Running the command creates an alignment of the middle bases of all split kmers 
 ska align [options] <split kmer files>
 
 Options:
--h		Print this help
+-h		Print this help.
 -f <file>	File of split kmer file names. These will be added to or 
 		used as an alternative input to the list provided on the 
 		command line.
--o <file>	Output file name [Default = reference_free.aln]
+-k		Print aligned split kmers to file.
+-o <file>	Prefix for output files. [Default = reference_free]
 -p <float>	Minimum proportion of isolates required to possess a split 
 		kmer for that kmer to be included in the alignment. 
 		[Default = 0.9]
+-s <file>	File of sample names to include in the alignment.
+-v		Output variant only alignment. [Default = all sites]
 ```
