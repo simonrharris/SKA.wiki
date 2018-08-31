@@ -1,3 +1,5 @@
+## Usage
+
 ```
 ska annotate [options] <kmer files>
 
