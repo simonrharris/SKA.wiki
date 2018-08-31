@@ -70,5 +70,5 @@ SKA includes several subcommands to carry out a number of different analysis tas
 * [[summary|ska summary]]: Print some summary statistics for one or more split kmer files
 * [[type|ska type]]: Type split kmer files using a set of allele fasta files and a profile file
 * [[unique|ska unique]]: Extract split kmers that are unique to a subset of samples
-* [[version|ska version]]: Just print the version and citation for SKA
+* version: Just print the version and citation for SKA
 * [[weed|ska weed]]: Remove split kmers from a split kmer file if they are present in a second split kmer file. This is useful for excluding split kmers that match mobile genetic elements, contaminants or adaptor sequences
