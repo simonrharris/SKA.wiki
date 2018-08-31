@@ -1,3 +1,5 @@
+## Usage
+
 ```
 ska info [options] <split kmer files>
 
