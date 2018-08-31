@@ -8,12 +8,14 @@ If this method is used to define kmers unique to a set of outbreak isolates, the
 ska unique [options]
 
 Options:
--f <file>	File of outgroup split kmer file names. Kmers from these 
-		files will be removed from the set found in the ingroup files.
--h		Print this help
--i <file>	File of ingroup split kmer file names. Unique kmers found 
+-f <file>	File of split kmer file names. These will be added to or 
+		used as an alternative input to the list provided on the 
+		command line.
+-h		Print this help.
+-i <file>	File of ingroup sample names. Unique kmers found 
 		in these files will be retained.
--o <file>	Output file name [Default = unique.kmers]
+-n		Allow Ns as in unique split kmers.
+-o <file>	Output file prefix. [Default = unique]
 -p <float>	Minimum proportion of ingroup isolates required to possess a 
 		split kmer for that kmer to be retained. [Default = 0.9]
 ```
