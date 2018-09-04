@@ -13,6 +13,8 @@ Kmers Size | The kmer size in the file
 \# kmers | Number of kmers in the file
 \# sample patterns | Number of sample patterns in the file
 
+Verbose output prints the same information in a longer form, but also prints the names of all samples in the file.
+
 ## Example output
 
 ### Verbose
