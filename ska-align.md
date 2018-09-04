@@ -7,7 +7,7 @@ The -v flag restricts the output to variant sites. i.e. those with at least two 
 
 The -k flag allows the user to print the aligned split kmers to file. This could be used to quickly add new samples to an alignment, or to annotate the kmers using ska annotate. If the -v option is used, only the kmers from variant aligned sites will be output.
 
-During the alignment process, SKA attempts to estimate the number of alignments that may have been missed due to multiple variants occurring within a single kmer length. This number is supposed to be a rough guide to whether SKA is providing complete results or not. For alignments of small numbers of closely-related samples the expected number of missed alignments will be small (and probably overestimated in many cases), but for diverse samples or large numbers of samples (where the total number of variant sites becomes high), many alignments would be missed. This is the reason that **SKA is not recommended for analysis of diverse samples**.
+During the alignment process, SKA attempts to estimate the number of alignments that may have been missed due to multiple variants occurring within a single kmer length. This number is supposed to be a rough guide to whether SKA is providing complete results or not. For alignments of small numbers of closely-related samples the expected number of missed alignments will be small (and probably overestimated in many cases), but for diverse samples or large numbers of samples (where the total number of variant sites becomes high), many alignments would be missed. This is the reason that **SKA align is not recommended for analysis of diverse samples**.
 
 ## Usage
 ```
