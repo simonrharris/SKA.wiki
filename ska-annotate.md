@@ -1,7 +1,7 @@
 # SKA annotate
 The annotate subcommand locates split kmers in a reference genome sequence and annotates them into a vcf (v4.3) format output file.
 
-If the input format is a gff file, split kmers matching CDS, tRNA or rRNA features will be annotated with the following information where availble. This will all be in the info field of the vcf.
+If the input format is a gff file, split kmers matching CDS, tRNA or rRNA features will be annotated in the info column of the vcf with the following information where available.
 * Feature ID
 * Feature type (CDS, tRNA or rRNA)
 * Strand
