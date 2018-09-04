@@ -15,6 +15,7 @@ File 1 | The name of the first split kmer file being compared
 File 2 | The name of the first split kmer file being compared
 Matches | Number of split kmers found in both files where the middle base is an A, C, G or T and matches between files
 Mismatches | Number of split kmers found in only one of the files
+Identity | Proportion of split kmers found in both files
 SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
 Ns | Number of split kmers found in both files where the middle base is an N in at least one of the files
 
@@ -23,7 +24,9 @@ Ns | Number of split kmers found in both files where the middle base is an N in 
 Column | Description
 ------ | ---------------------------------------------
 File | The name of the split kmer file
-Cluster | An index for the cluster containing the file
+Cluster__autocolour | An index for the cluster containing the file
+
+Note: The __autocolour suffix to the Cluster column is to allow automatic colouring when the file is opened in [MicroReact](www.microreact.org)
 
 ## Usage
 ```
