@@ -26,7 +26,7 @@ Column | Description
 File | The name of the split kmer file
 Cluster__autocolour | An index for the cluster containing the file
 
-Note: The __autocolour suffix to the Cluster column is to allow automatic colouring when the file is opened in [MicroReact](www.microreact.org)
+Note: The __autocolour suffix to the Cluster column is to allow automatic colouring when the file is opened in [MicroReact](https://www.microreact.org)
 
 ## Usage
 ```
