@@ -37,7 +37,7 @@ ska align -o reference_free.aln merged.skf sample3.skf
 ```
 Create a split kmer file for mobile elements from a reference genome
 ```
-ska fasta -o MGE MGE.fasta
+ska fasta -o MGEs MGEs.fasta
 ```
 Weed out the MGE split kmers from each of the sample split kmer files
 ```
