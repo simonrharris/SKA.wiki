@@ -19,6 +19,9 @@ SKA fasta and SKA alleles can create split kmers from [fasta](https://en.wikiped
 
 ## File of file names
 Many of the SKA subcommands allow input of a list of split kmer files in a file of file names. This is simply a file containing a white-space separated list of split kmer file locations.
-
+```
+sample 1 sample2
+sample3
+```
 ## File of sample names
 As with the file of file names, many SKA subcommands provide the option to restrict the analysis to a set of samples listed in a file containing a white-space separated list of sample names. This is particularly useful for analysing a subset of samples in a merge split kmer file contianing a large number of samples. SKA distance also outputs clusters in this format in files called <prefix>.cluster.<cluster number>.txt.
