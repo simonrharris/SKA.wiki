@@ -9,7 +9,7 @@ Compared with most read-mapping or assembly-based approaches for identifying gen
 Please see the [readme](https://github.com/simonrharris/SKA) from the SKA github repository for installation instructions.
 
 ## Synopsis
-Create split kmer files for a set of paired fastq files for a number of DNA samples
+Create split kmer files for a set of paired fastq files for a number of DNA samples using [[ska fastq|ska fastq]]
 ```
 ska fastq -o sample1 sample1_1.fastq.gz sample1_2.fastq.gz
 ska fastq -o sample2 sample2_1.fastq.gz sample2_2.fastq.gz
