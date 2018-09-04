@@ -32,8 +32,8 @@ Number of sample patterns: 12515
 
 ### Tabulated
 ```
-File	Kmer size	# samples	# kmers	# sample patterns
-merged.skf	15	30	2819105	12515
+File		Kmer size	# samples	# kmers		# sample patterns
+merged.skf	15		30		2819105		12515
 ```
 
 ## Usage
