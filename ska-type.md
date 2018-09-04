@@ -1,7 +1,7 @@
 ## Usage
 
 ```
-ska type [options] <locus fasta filess>
+ska type [options] <locus fasta files>
 
 Options:
 -h		Print this help.
