@@ -3,6 +3,10 @@ The align subcommand allows reference-free alignment of split kmer files.
 
 Running the command creates an alignment of the middle bases of all split kmers that are present in at least a proportion of the split kmer files. This proportion is defined by the user using the -p option and must be between 0 and 1. It should be noted that allowing split kmers that are only found in few samples to be included in the alignment may lead to the addition of noise. However, being too stringent can lose some signal, particularly in datasets which are more diverse.
 
+The -v flag restricts the output to variant sites. i.e. those with at least two different bases (A, C, G or T) present at the site. This can be useful as input for phylogenetic reconstruction methods. SKA will also output the number of A, C, G ant T 'constant' sites (note these may also contain Ns or gaps), which can be input into some ML and Bayesian phylogenetic reconstruction methods for ascertainment bias correction.
+
+The -k flag allows the user to print the aligned split kmers to file. This could be used to quickly add new samples to an alignment, or to annotate the kmers using ska annotate. If the -v option is used, only the kmers from variant aligned sites will be output.
+
 ## Usage
 ```
 ska align [options] <split kmer files>
