@@ -1,3 +1,10 @@
+# SKA merge
+The merge subcommand merges multiple split kmer files into a single file.
+
+To add samples to an existing split kmer file, simply give the prefix of the file to merge into as the output file name.
+
+SKA merge can also be used to extract samples from one or more merged split kmer files. To do this, simply provide a list of samples using a 
+
 ## Usage
 
 ```
