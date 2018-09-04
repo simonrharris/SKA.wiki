@@ -8,9 +8,13 @@ Column | Description
 Subject| The name of the split kmer subject file being compared to the query file
 Kmers unique to Query | Number of kmers found only in the query split kmer file
 Kmers unique to Subject | Number of kmers found only in the subject split kmer file
-% kmers matching | Percentage of kmers that match between the two files
+Matches | Number of kmers matching between the files
+% kmers in Query matching | Percentage of query kmers that match a subject kmer
+% kmers in Subject matching | Percentage of subject kmers that match a query kmer
 SNPs | Number of SNPs between the middle bases of the matching split kmers
 %ID of matching kmers | Percentage of matching split kmers with a SNP
+%ID of query kmers | Percentage of query kmers that match a subject kmer with a SNP
+%ID of subject kmers | Percentage of subject kmers that match a query kmer with a SNP
 Ns in Query | Number of split kmers with an N as the middle base in the query only
 Ns in Subject | Number of split kmers with an N as the middle base in the subject only
 Ns in both | Number of split kmers with an N as the middle base in both
