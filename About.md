@@ -48,13 +48,13 @@ Align the weeded kmer files against the reference genome
 ```
 ska map -o reference.aln -r reference.fasta merged.weeded.skf sample3.weeded.skf
 ```
-Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1). For this you require a [sample file|] containing the names of the ingroup sample names (sample2 and sample3) and a file containing the names of the outgroup split kmer files (sample1.kmers)
+Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1). For this you require a [[sample file|Common file types]] containing the names of the ingroup samples (sample2 and sample3)
 ```
-ska unique -o unique -f outgroup.fofn -i ingroup.fofn
+ska unique -o unique merged.weeded.skf sample3.weeded.skf -i ingroup.fofn
 ```
 Quickly assess if new samples contains those unique kmers (i.e. seem to be related to samples 2 and 30)
 ```
-ska compare -q unique.kmers sample4.kmers sample5.kmers sample6.kmers
+ska compare -q unique.skf sample4.skf sample5.skf sample6.skf
 ```
 
 ## Subcommands
