@@ -17,6 +17,10 @@ For CDS features the following will also be included where available
 * Alternate amino acids (comma separated list matching the alt bases in the 5th column of the vcf file)
 * Product (only output when the -p flag is used)
 
+By default split kmers that are repetitive in the reference sequence will not be annotated. To annotate them, use the -i flag. Bases annotated on the basis of repetitive split kmers will be labelled with the RR (repeat region) flag in the info column.
+
+By default all split kmers that map to the reference sequence are annotated (except repeats, see above). To only annotate split kmers with a middle base that differs from the reference sequence, use the -v flag.
+
 ## Usage
 
 ```
