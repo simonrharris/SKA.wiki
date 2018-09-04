@@ -1,6 +1,8 @@
 # SKA fasta
 The fasta subcommand creates a [[split kmer file|split kmer files]] from one or more fasta files.
 
+The command creates a split kmer file containing a single sample with all split kmers from all fasta files provided to it. To create separate split kmer files for each sequence in a fasta file, use [[ska alleles|ska alleles]] instead.
+
 ## Usage
 ```
 ska fasta [options] <fasta files>
