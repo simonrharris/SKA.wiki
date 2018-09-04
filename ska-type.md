@@ -1,7 +1,7 @@
 ## Usage
 
 ```
-ska type [options] <subject split kmer files>
+ska type [options] <locus fasta filess>
 
 Options:
 -h		Print this help.
