@@ -7,7 +7,9 @@ The clustering method employed is very simple. Samples are clustered if they mee
 and
 2. They meet the identity cutoff [Default = 0.9]. I.e. they share at least this proportion of the total number split kmers in the file with fewer kmers.
 
-## Distance output columns
+## Output files
+
+# Distance.txt output columns
 
 Column | Description
 ------ | ------------------------------------------------
@@ -19,7 +21,7 @@ Identity | Proportion of split kmers found in both files
 SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
 Ns | Number of split kmers found in both files where the middle base is an N in at least one of the files
 
-## Cluster output columns
+# Clusters.txt output columns
 
 Column | Description
 ------ | ---------------------------------------------
@@ -27,6 +29,14 @@ File | The name of the split kmer file
 Cluster__autocolour | An index for the cluster containing the file
 
 Note: The __autocolour suffix to the Cluster column is to allow automatic colouring when the file is opened in [MicroReact](https://www.microreact.org)
+
+# Cluster.x.txt files
+
+For all clusters comprising two or more samples a [[samples file|Common output formats]] will be produced. These files can be used as input for many SKA subcommands.
+
+# Dot file
+
+A graph connecting samples using the cutoffs defined by the user is output and can be visualised along with the clusters.txt file in [MicroReact](https://www.microreact.org).
 
 ## Usage
 ```
