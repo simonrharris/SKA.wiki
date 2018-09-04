@@ -1,10 +1,10 @@
 # SKA fastq
 The fastq subcommand creates a [[split kmer file|split kmer files]] from one or more fastq files.
 
-
+The command creates a split kmer file containing a single sample with all split kmers from all fastq files provided to it.
 
 ## Filtering
-To remove noisy kmers caused by sequencing error from the split kmer file, ska uses two approaches. First, it only creates kmers from sequence for which the base quality scores are all above a cutoff defined using the -q option. The default is a cutoff of 20, which in our experience gives a good balance between removing noise and retaining as much information as possible. The second filtering step is to remove any kmers that have a coverage of less than 4 or less than 2 in either of the fastq files if two files are provided. These defaults can be changed using the -c and -f options respectively. Finally, the base call for the middle base in the split kmer is filtered to remove any bases which are found in less than 20% of the kmers. This is a strategy often used in read mapping to account for sequencing error, and can be adjusted using the -m option.
+To remove noisy kmers caused by sequencing error from the split kmer file, ska uses two approaches. First, it only creates kmers from sequence for which the base quality scores are all above a cutoff defined using the -q option. The default is a cutoff of 20, which in our experience gives a good balance between removing noise and retaining as much information as possible. The second filtering step is to remove any kmers that have a coverage of less than 4 or less than 2 in any of the fastq files if more than one file is provided. These defaults can be changed using the -c and -f options respectively. Finally, the base call for the middle base in the split kmer is filtered to remove any bases which are found in less than 20% of the kmers. This is a strategy often used in read mapping to account for sequencing error, and can be adjusted using the -m option.
 
 ## Usage
 ```
