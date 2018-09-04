@@ -1,3 +1,6 @@
+#SKA alleles
+The alleles subcommand creates split kmer files from multifasta files (i.e. fasta files containing one or more sequences).  While [[ska fasta|ska fasta]] creates a split kmer file containing a single sample with all split kmers from all fasta files provided to it, ska alleles creates a file with one sample per sequence in the fasta file(s).
+
 ## Usage
 
 ```
