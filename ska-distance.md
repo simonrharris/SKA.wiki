@@ -1,5 +1,5 @@
 # SKA distance
-The distance subcommand allows calculation of pairwise distances between split kmer files and single-linkage clustering based on user-defined SNP and identity cutoffs.
+The distance subcommand allows calculation of pairwise distances between and single-linkage clustering of samples in split kmer files based on user-defined SNP and identity cutoffs.
 
 ## Clustering cutoffs
 The clustering method employed is very simple. Samples are clustered if they meet the requirements of both of the following
