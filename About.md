@@ -19,6 +19,10 @@ Print a brief summary of the split kmer files to check that they are consistent 
 ```
 ska summary sample1.skf sample2.skf sample3.skf
 ```
+Type MLST loci for sample1
+```
+ska type -q sample1.skf -p MLST_profiles.tsv locus1_alleles.fasta locus2_alleles.fasta locus3_alleles.fasta locus4_alleles.fasta locus5_alleles.fasta locus6_alleles.fasta locus7_alleles.fasta
+```
 Compare split kmers in sample 1 with those in samples 2 and 3
 ```
 ska compare -q sample1.skf sample2.skf sample3.skf
