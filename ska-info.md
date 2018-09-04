@@ -3,6 +3,16 @@ The info subcommand prints some summary statistics for one or more split kmer fi
 
 The output can be in a verbose or tabulated (using -t flag) format.
 
+## Output columns in tabulated format
+
+Column | Description
+------ | ------------------------------------------------
+File| The name of the split kmer file
+Kmers Size | The kmer size in the file
+# samples | Number of samples in the file
+# kmers | Number of kmers in the file
+# sample patterns | Number of sample patterns in the file
+
 ## Usage
 
 ```
