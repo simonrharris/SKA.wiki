@@ -4,9 +4,9 @@
 A split kmer is simply two kmers separated by a single base. Searching for exact matches is extremely fast. Searching for split kmers retains this speed, but allows variation in the middle base. Therefore, single nucleotide polymorphisms can be quickly identified between files in cases where the flanking kmers are conserved.
 
 ## The split kmer file format
-Split kmer files contain each unique split kmer identified within a sequence. For fastq files, these are filtered to attempt to remove noise caused by sequencing error (see [[ska fastq|ska fastq]] for details on filtering).
+Split kmer files contain each unique split kmer identified within a sequence. For fastq files, these are filtered to attempt to remove noise caused by sequencing error (see [[ska fastq|ska fastq]] for details on filtering). SKA names split kmer files with a .skf (split kmer file) suffix.
 
-There is no real need to looka t the split kmers files, but for those interested, the format is described here.
+There is no real need to look at the split kmers files, but for those interested, the format is described here.
 
 The first three lines of the split kmer file are the header. The first line contains the version of SKA that created the file, the second line contains a single integer, which is the kmer size used to create the file, and the third line contains a list of the samples in the file.
 
@@ -22,8 +22,14 @@ Many of the SKA subcommands allow input of a list of split kmer files in a file 
 
 e.g.
 ```
-sample 1 sample2
-sample3
+sample1.skf sample2.skf
+sample3.skf
 ```
 ## File of sample names
 As with the file of file names, many SKA subcommands provide the option to restrict the analysis to a set of samples listed in a file containing a white-space separated list of sample names. This is particularly useful for analysing a subset of samples in a merge split kmer file contianing a large number of samples. SKA distance also outputs clusters in this format in files called <prefix>.cluster.<cluster number>.txt.
+
+e.g.
+```
+sample1 sample2
+sample3
+```
