@@ -11,43 +11,46 @@ Please see the [readme](https://github.com/simonrharris/SKA) from the SKA github
 ## Synopsis
 Create split kmer files for a set of paired fastq files for a number of DNA samples
 ```
-ska fastq -o sample1.kmers sample1_1.fastq.gz sample1_2.fastq.gz
-ska fastq -o sample2.kmers sample2_1.fastq.gz sample2_2.fastq.gz
-ska fastq -o sample3.kmers sample3_1.fastq.gz sample3_2.fastq.gz
+ska fastq -o sample1 sample1_1.fastq.gz sample1_2.fastq.gz
+ska fastq -o sample2 sample2_1.fastq.gz sample2_2.fastq.gz
+ska fastq -o sample3 sample3_1.fastq.gz sample3_2.fastq.gz
 ```
 Print a brief summary of the split kmer files to check that they are consistent with the species you were sequencing
 ```
-ska summary sample1.kmers sample2.kmers sample3.kmers
+ska summary sample1.skf sample2.skf sample3.skf
 ```
 Compare split kmers in sample 1 with those in samples 2 and 3
 ```
-ska compare -q sample1.kmers sample2.kmers sample3.kmers
+ska compare -q sample1.skf sample2.skf sample3.skf
+```
+Merge samples1 and 2 into a single file
+```
+ska merge -o merged sample1.skf sample2.skf
 ```
 Calculate pairwise distances of the three samples and assign them to clusters based on a 25 SNP cutoff and a minimum split kmer identity of 95%
 ```
-ska distance -c clusters.tsv -d distances.tsv -s 25 -i 0.95 sample1.kmers sample2.kmers sample3.kmers
+ska distance -s 25 -i 0.95 merged.skf sample3.skf
 ```
 Produce a reference-free alignment of split kmers from the three samples
 ```
-ska align -o reference_free.aln sample1.kmers sample2.kmers sample3.kmers
+ska align -o reference_free.aln merged.skf sample3.skf
 ```
 Create a split kmer file for mobile elements from a reference genome
 ```
-ska fasta -o MGE.kmers MGE.fasta
+ska fasta -o MGE MGE.fasta
 ```
 Weed out the MGE split kmers from each of the sample split kmer files
 ```
-ska weed -o sample1.kmers.weeded sample1_1.kmers
-ska weed -o sample2.kmers.weeded sample2_1.kmers
-ska weed -o sample3.kmers.weeded sample3_1.kmers
+ska weed -i MGEs.skf merged.skf
+ska weed -i MGEs.skf sample3.skf
 ```
 Align the weeded kmer files against the reference genome
 ```
-ska map -o reference.aln -r reference.fasta sample1.kmers.weeded sample2.kmers.weeded sample3.kmers.weeded
+ska map -o reference.aln -r reference.fasta merged.weeded.skf sample3.weeded.skf
 ```
-Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1). For this you require a file containing the names of the ingroup split kmer files (sample2.kmers and sample 3.kmers) and a file containing the names of the outgroup split kmer files (sample1.kmers)
+Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1). For this you require a [sample file|] containing the names of the ingroup sample names (sample2 and sample3) and a file containing the names of the outgroup split kmer files (sample1.kmers)
 ```
-ska unique -o unique.kmers -f outgroup.fofn -i ingroup.fofn
+ska unique -o unique -f outgroup.fofn -i ingroup.fofn
 ```
 Quickly assess if new samples contains those unique kmers (i.e. seem to be related to samples 2 and 30)
 ```
