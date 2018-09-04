@@ -52,7 +52,7 @@ Produce a reference-free alignment of variant split kmers from the three samples
 ```
 ska align -v -o reference_free merged.weeded.skf sample3.weeded.skf
 ```
-Annotate the variant split kmers from the previous command on a gff of a reference genome and include product descriptions in the output vcf using [[ska annotate|ska annotate]]
+Annotate the variant split kmers from the previous command on a gff of a reference genome and include product descriptions in the output vcf using [ska annotate]
 ```
 ska annotate -p -r reference.gff -o annotated_variants reference_free_variant.skf
 ```
