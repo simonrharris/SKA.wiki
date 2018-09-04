@@ -31,10 +31,6 @@ Calculate pairwise distances of the three samples and assign them to clusters ba
 ```
 ska distance -s 25 -i 0.95 merged.skf sample3.skf
 ```
-Produce a reference-free alignment of split kmers from the three samples
-```
-ska align -o reference_free.aln merged.skf sample3.skf
-```
 Create a split kmer file for mobile elements from a reference genome
 ```
 ska fasta -o MGEs MGEs.fasta
@@ -47,6 +43,14 @@ ska weed -i MGEs.skf sample3.skf
 Align the weeded kmer files against the reference genome
 ```
 ska map -o reference.aln -r reference.fasta merged.weeded.skf sample3.weeded.skf
+```
+Produce a reference-free alignment of variant split kmers from the three samples and output the variant split kmers to file.
+```
+ska align -v -o reference_free merged.weeded.skf sample3.weeded.skf
+```
+Annotate the variant split kmers from the previous command on a gff of a reference genome and include product descriptions in the output vcf
+```
+ska annotate -p -r reference.gff -o annotated_variants reference_free_variant.skf
 ```
 Identify split kmers that are unique to samples 2 and 3 (assuming that they are more similar than either is to sample 1). For this you require a [[sample file|Common file types]] containing the names of the ingroup samples (sample2 and sample3)
 ```
