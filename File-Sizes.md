@@ -1,6 +1,6 @@
 ## File sizes
 
-### Split kmer files from fasta references
+### Split kmer files from fasta references (ska fasta)
 
 |Species | Accession Number | Number of Contigs | Genome Length | File size
 |------- |---------------- | ----------------- | ------------- | ----------
@@ -8,7 +8,7 @@
 |*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 17Mb
 |*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 54Mb
 
-### Creating split kmer files from fastq files
+### Creating split kmer files from fastq files (ska fastq)
 
 Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Size | Mean File Size
 ----------------------- |----|-------------| ---------------| -------|-------
@@ -16,7 +16,7 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 20Mb | 18Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 55Mb | 54Mb
 
-### Merging split kmer files
+### Merging split kmer files (ska merge)
 
 Species | # Files | Mean # kmers | Merged File Size
 ------- |---------|------------| --------------
