@@ -4,9 +4,9 @@
 
 |Species | Accession Number | # Contigs | Genome Length | Memory Used
 |------- |---------------- | ----------------- | ------------- | ----------
-|*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 197Mb
-|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 168Mb
-|*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 169Mb
+|*Staphylococcus aureus* | HE681097 | 1 | 2,832,299 | 197Mb
+|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 168Mb
+|*Escherichia coli* | GCA_000703365.1 | 7 | 5,412,686 | 169Mb
 *Listeria monocytogenes* | 31 |  | 
 *Salmonella enterica* | 23 |  | 
 
