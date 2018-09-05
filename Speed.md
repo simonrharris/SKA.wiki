@@ -7,6 +7,8 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 *Staphylococcus aureus* | HE681097 | 1 | 2832299 | 5.26336s
 *Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 2.69554s
 *Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 10.0646s
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Creating split kmer files from fastq files
 
@@ -15,6 +17,8 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 370.96 | 98.33s
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 438.17s | 271.35s
 *Escherichia coli* | 9 | 2,122,840 |  | 266.39s | 145.21s
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Merging split kmer files
 
@@ -23,6 +27,8 @@ Species | # Files | Mean # kmers | Time Taken
 *Staphylococcus aureus* | 65 | 2,761,345 | 120.62s
 *Campylobacter jejuni* | 22 | 1,680,619 | 29.962s
 *Escherichia coli* | 9 | 5,116,311 | 41.0218s
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Aligning samples from merged files (ska align)
 
@@ -31,3 +37,5 @@ Species | # samples | # kmers | Time Taken
 *Staphylococcus aureus* | 65 | 7,256,936 | 37.3134s
 *Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
