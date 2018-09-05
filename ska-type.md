@@ -14,7 +14,7 @@ ACTGCAGC
 ```
 Where the string before the underscore (abc) is the name of the locus and the integer after the underscore (1,2,...,N) is the allele number. 
 
-The profiles file should have the following format.
+The profiles file should have the following format, which is a common format, for example when downloading profiles from [bigsDB](https://pubmlst.org/software/database/bigsdb/).
 
 The first row should be a header row and all following rows represent a single profile.
 
