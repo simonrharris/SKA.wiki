@@ -9,7 +9,7 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 *C. jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.70s
 *E. coli* | GCA_000703365.1 | 7 | 5,412,686 | 10.06s
 *L. monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 | 5.63s
-*S. enterica* | GCA_000439415.1 | 2 | 4808805 | 10.88s
+*S. enterica* | GCA_000439415.1 | 2 | 4,808,805 | 10.88s
 
 ### Creating split kmer files from fastq files (ska fastq)
 
