@@ -4,9 +4,9 @@
 
 Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
-*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 5.26336s
-*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 2.69554s
-*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 10.0646s
+*Staphylococcus aureus* | HE681097 | 1 | 2,832,299 | 5.26336s
+*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.69554s
+*Escherichia coli* | GCA_000703365.1 | 7 | 5,412,686 | 10.0646s
 *Listeria monocytogenes* | |  | 
 *Salmonella enterica* | |  | 
 
