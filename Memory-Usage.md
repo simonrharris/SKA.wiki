@@ -18,8 +18,8 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean M
 
 ### Merging split kmer files
 
-Species | # files | Mean kmers | Maximum Memory
+Species | # Files | Mean kmers | Maximum Memory
 ------- |---------|------------| --------------
 *Staphylococcus aureus* | 65 |  | 
 *Campylobacter jejuni* | 22 |  |  
-*Escherichia coli* | 9 |  |  
+*Escherichia coli* | 9 |  |  794Mb
