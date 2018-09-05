@@ -1,4 +1,5 @@
-## Speed (timings based on a 2.1 GHz AMD Opteron Processor)
+## Speed 
+All timings based on a 2.1 GHz AMD Opteron Processor. Other processors have been shown to produce significantly faster results.
 
 ### Creating split kmer files from fasta files (ska fasta)
 
