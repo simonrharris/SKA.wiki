@@ -45,8 +45,8 @@ Species | # samples | # kmers | Time Taken
 
 Species | Reference | Reference Size | # samples | # kmers | Time Taken
 ------- |-----------|----------------| ----------|---------|------------
-*S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 22.42s
-*C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 
-*E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |  
+*S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 21.26s
+*C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 8.02s
+*E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 | 
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 
 *S. enterica* | GCA_000439415.1 | 4.8Mb | 23 | 4,966,894 | 
