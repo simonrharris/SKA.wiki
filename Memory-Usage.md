@@ -2,7 +2,7 @@
 
 ### Creating split kmer files from fasta files
 
-|Species | Accession Number | Number of Contigs | Genome Length | Memory Used
+|Species | Accession Number | # Contigs | Genome Length | Memory Used
 |------- |---------------- | ----------------- | ------------- | ----------
 |*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 197Mb
 |*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 168Mb
@@ -10,8 +10,16 @@
 
 ### Creating split kmer files from fastq files
 
-Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean Memory
+Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean Memory
 ----------------------- |----|-------------| ---------------| -------|-------
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 595Mb | 378Mb
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 1075Mb | 662Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 899Mb | 718Mb
+
+### Merging split kmer files
+
+Species | # files | Mean kmers | Maximum Memory
+------- |---------|------------| --------------
+*Staphylococcus aureus* | 65 |  | 
+*Campylobacter jejuni* | 22 |  |  
+*Escherichia coli* | 9 |  |  
