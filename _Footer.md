@@ -1,1 +1,0 @@
-![One Step Beyond](https://github.com/simonrharris/SKA/blob/master/images/ska.png)
