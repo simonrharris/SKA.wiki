@@ -18,7 +18,7 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 
 ### Merging split kmer files
 
-Species | # Files | Mean kmers | Merged File Size
+Species | # Files | Mean # kmers | Merged File Size
 ------- |---------|------------| --------------
 *Staphylococcus aureus* | 65 |  | 
 *Campylobacter jejuni* | 22 |  |  
