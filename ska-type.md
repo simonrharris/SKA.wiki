@@ -29,6 +29,22 @@ ST	abc	def	ghi	jkl	mno	pqr	stu	clonal_complex
 ```
 
 ## Output format
+The output will be printed to screen as a tab delimited list of samples with the allele(s) identified for each locus and their ST where a profiles file was provided.
+
+Where multiple alleles of a locus are matched equally well, both alleles will be listed, separated by forward slashes. For each allele match some suffix characters describe particular features of the match:
+* An sterisk (*) indicates that the match is not identical (i.e. there was no perfect match found
+* A hyphen (-) indicates that there were gaps in the alignment to the allele, indicating either that the allele was incomplete in the sample (possibly due to poor sequencing quality or a true deletion), or that the allele in the sample was too diverse from any of the alleles in the locus file to match the entire sequence (i.e. has at least 2 SNPs within a kmer length or includes indels)
+* An N indicates that the split kmers mapped to the allele included at least one N. i.e. the sample included uncertainty in the split kmers matching the allele
+Where there is uncertainty in the allele calls or no identical match is found for at least one allele, then the ST column will be filled with a hyphen.
+
+### Example output
+```
+Sample	abc	def	ghi	jkl	mno	pqr	stu	ST
+sample1	1	1	1	1	1	1	1	1
+sample2	2	1	5	2	1	1	2	2
+sample3	2	1	5*	2	1	1	2	-
+sample4	1	2	2/7*-	1/8*-	3	4	1	-
+```
 
 ## Usage
 
