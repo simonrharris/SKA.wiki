@@ -21,5 +21,5 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean M
 Species | # Files | Mean # kmers | Maximum Memory
 ------- |---------|------------| --------------
 *Staphylococcus aureus* | 65 |  | 
-*Campylobacter jejuni* | 22 |  |  
-*Escherichia coli* | 9 |  |  794Mb
+*Campylobacter jejuni* | 22 | 1,680,619 | 154Mb
+*Escherichia coli* | 9 | 5,116,311 | 794Mb
