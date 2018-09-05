@@ -5,7 +5,7 @@
 |Species | Accession Number | Number of Contigs | Genome Length | File size
 |------- |---------------- | ----------------- | ------------- | ----------
 |*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 30Mb
-|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 
+|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 17Mb
 |*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 54Mb
 
 ### Creating split kmer files from fastq files
