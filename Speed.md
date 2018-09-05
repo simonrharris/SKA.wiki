@@ -28,6 +28,6 @@ Species | # Files | Mean # kmers | Time Taken
 
 Species | # samples | # kmers | Time Taken
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 |  | 
+*Staphylococcus aureus* | 65 | 7,256,936 | 
 *Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
