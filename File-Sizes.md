@@ -21,5 +21,5 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 Species | # Files | Mean # kmers | Merged File Size
 ------- |---------|------------| --------------
 *Staphylococcus aureus* | 65 |  | 
-*Campylobacter jejuni* | 22 |  | 29Mb
+*Campylobacter jejuni* | 22 | 1,680,619 | 29Mb
 *Escherichia coli* | 9 | 5,116,311 |  56Mb
