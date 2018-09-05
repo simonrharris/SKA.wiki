@@ -5,7 +5,7 @@
 Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
 *Staphylococcus aureus* | HE681097 | 1 | 2832299 | 5.12003s
-*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 3.17794s
+*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 2.69554s
 *Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 10.0646s
 
 ### Creating split kmer files from fastq files
