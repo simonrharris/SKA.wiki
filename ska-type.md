@@ -18,7 +18,7 @@ The profiles file should have the following format.
 
 The first row should be a header row and all following rows represent a single profile.
 
-Each row must be tab separated into columns. One column must be labelled "ST" in the header row, and this column should be the sequence type of each profile in the following rows. If a column is labelled "clonal_complex", this will be treated as information on the clonal complex of the sequence type, and not included as an allele. This column can be treated as free text. All other column headers are interpreted as locus names, and should match the locus names in the locus fasta files. For all rows following the header row, these columns must be filled with integers representing allele numbers and must correspond with the allele numbers in the appropriate locus fasta file.
+Each row must be tab separated into columns. One column must be labelled "ST" in the header row, and this column should be the sequence type of each profile in the following rows. If a column is labelled "clonal_complex", this will be treated as information on the clonal complex of the sequence type, and not included as an allele. This column can be treated as free text but will not appear in the output. All other column headers are interpreted as locus names, and should match the locus names in the locus fasta files. For all rows following the header row, these columns must be filled with integers representing allele numbers and must correspond with the allele numbers in the appropriate locus fasta file.
 
 ## Output format
 
