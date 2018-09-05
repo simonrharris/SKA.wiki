@@ -12,7 +12,7 @@
 
 Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Size | Mean File Size
 ----------------------- |----|-------------| ---------------| -------|-------
-*Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | |
+*Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 30Mb | 30Mb
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 20Mb | 18Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 55Mb | 54Mb
 
