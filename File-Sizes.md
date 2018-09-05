@@ -27,5 +27,5 @@ Species | # Files | Mean # kmers | Merged File Size
 *Staphylococcus aureus* | 65 | 2,761,345 | 77Mb
 *Campylobacter jejuni* | 22 | 1,680,619 | 29Mb
 *Escherichia coli* | 9 | 5,116,311 |  56Mb
-*Listeria monocytogenes* | 31 |  | 
+*Listeria monocytogenes* | 31 |  | 86Mb
 *Salmonella enterica* | 23 | 4,660,457 | 53Mb
