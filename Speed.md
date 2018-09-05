@@ -12,6 +12,6 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 
 Species | # Paired Files | Mean # Reads | Mean # Bases | Mean Time Taken Per Pair Of Files | Median Time Taken
 ----------------------- |----|-------------| ---------------| -------|-------
-*Staphylococcus aureus* | 65 | 1,608,999 | 14,499,545,426 | 91.39s |
+*Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 91.39s |
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 271.35s | 286.85s
 *Escherichia coli* | 9 | 2,122,840 |  | 145.21s | 122s
