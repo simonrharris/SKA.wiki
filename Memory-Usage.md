@@ -23,3 +23,11 @@ Species | # Files | Mean # kmers | Maximum Memory
 *Staphylococcus aureus* | 65 |  | 
 *Campylobacter jejuni* | 22 | 1,680,619 | 154Mb
 *Escherichia coli* | 9 | 5,116,311 | 794Mb
+
+### Aligning samples from merged files (ska align)
+
+Species | # samples | # kmers | Maximum Memory
+------- |---------|------------| --------------
+*Staphylococcus aureus* | 65 |  | 
+*Campylobacter jejuni* | 22 |  | 176Mb
+*Escherichia coli* | 9 |  |  
