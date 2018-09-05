@@ -1,6 +1,6 @@
 ## Memory Usage
 
-### Creating split kmer files from fasta files
+### Creating split kmer files from fasta files (ska fasta)
 
 |Species | Accession Number | # Contigs | Genome Length | Memory Used
 |------- |---------------- | ----------------- | ------------- | ----------
@@ -10,7 +10,7 @@
 *Listeria monocytogenes* | |  | 
 *Salmonella enterica* | |  | 
 
-### Creating split kmer files from fastq files
+### Creating split kmer files from fastq files (ska fastq)
 
 Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean Memory
 ----------------------- |----|-------------| ---------------| -------|-------
@@ -20,7 +20,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean M
 *Listeria monocytogenes* | 31 |  | 
 *Salmonella enterica* | 23 | 3,665,520 |  | 1050Mb | 725Mb
 
-### Merging split kmer files
+### Merging split kmer files (ska merge)
 
 Species | # Files | Mean # kmers | Maximum Memory
 ------- |---------|------------| --------------
