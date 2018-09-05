@@ -10,6 +10,8 @@
 
 ### Creating split kmer files from fastq files
 
-Species | Number of Paired Files | Total Number of Reads | Total Number of Bases | Maximum Memory | Mean Memory Per Pair of Files
+Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean Memory Per Pair of Files
 ----------------------- |----|-------------| ---------------| -------|-------
-*Staphylococcus aureus* | 65 | 104,584,914 | 14,499,545,426 | 595Mb | 378Mb
+*Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 595Mb | 378Mb
+*Campylobacter jejuni* | 22 | 3,361,254 |  | 1075Mb | 641Mb
+*Escherichia coli* | 9 | 2,122,840 |  | 899Mb | 718.2Mb
