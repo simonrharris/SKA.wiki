@@ -15,3 +15,19 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | | 91.39s
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 438.17s | 271.35s
 *Escherichia coli* | 9 | 2,122,840 |  | 266.39s | 145.21s
+
+### Merging split kmer files
+
+Species | # Files | Mean # kmers | Time Taken
+------- |---------|------------| --------------
+*Staphylococcus aureus* | 65 |  | 
+*Campylobacter jejuni* | 22 | 1,680,619 | 29.962s
+*Escherichia coli* | 9 | 5,116,311 | 41.0218s
+
+### Aligning samples from merged files (ska align)
+
+Species | # samples | # kmers | Time Taken
+------- |---------|------------| --------------
+*Staphylococcus aureus* | 65 |  | 
+*Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
+*Escherichia coli* | 9 | 5,265,848 | 14.0635s
