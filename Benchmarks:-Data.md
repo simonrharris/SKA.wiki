@@ -2,7 +2,7 @@
 
 The raw sequence data used in the benchmarks in this wiki are from two sources.
 1) 65 *Staphylococcus aureus* samples from [Harris, SR et al. 2012. Whole-genome sequencing for analysis of an outbreak of meticillin-resistant Staphylococcus aureus: a descriptive study. The Lancet Infectious Diseases, Volume 13, Issue 2, pages 130 - 136](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2812%2970268-2/abstract?code=lancet-site)
-2) 22 *Campylobacter jejuni*, 9 *Escherichia coli*, 31 *Listeria monocytogenes* and *Salmonella enterica* from [Timme RE et al. 2017. Benchmark datasets for phylogenomic pipeline validation, applications for foodborne pathogen surveillance. PeerJ, Volume 5, pages e3893](https://peerj.com/articles/3893/). Data available on [github](https://github.com/WGS-standards-and-analysis/datasets)
+2) 22 *Campylobacter jejuni*, 9 *Escherichia coli*, 31 *Listeria monocytogenes* and 23 *Salmonella enterica* from [Timme RE et al. 2017. Benchmark datasets for phylogenomic pipeline validation, applications for foodborne pathogen surveillance. PeerJ, Volume 5, pages e3893](https://peerj.com/articles/3893/). Data available on [github](https://github.com/WGS-standards-and-analysis/datasets)
 
 ## Accession Numbers
 
