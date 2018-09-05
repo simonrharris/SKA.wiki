@@ -27,7 +27,7 @@ Species | # Files | Mean # kmers | Maximum Memory
 *Staphylococcus aureus* | 65 | 2,761,345 | 1,147Mb
 *Campylobacter jejuni* | 22 | 1,680,619 | 154Mb
 *Escherichia coli* | 9 | 5,116,311 | 794Mb
-*Listeria monocytogenes* | 31 |  | 441Mb
+*Listeria monocytogenes* | 31 | 2,901,968 | 441Mb
 *Salmonella enterica* | 23 | 4,660,457 | 743Mb
 
 ### Aligning samples from merged files (ska align)
