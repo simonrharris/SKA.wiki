@@ -15,3 +15,11 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | |
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 20Mb | 18Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 55Mb | 54Mb
+
+### Merging split kmer files
+
+Species | # Files | Mean kmers | Merged File Size
+------- |---------|------------| --------------
+*Staphylococcus aureus* | 65 |  | 
+*Campylobacter jejuni* | 22 |  |  
+*Escherichia coli* | 9 |  |  58Mb
