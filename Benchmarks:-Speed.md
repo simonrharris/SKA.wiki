@@ -40,3 +40,13 @@ Species | # samples | # kmers | Time Taken
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
 *Listeria monocytogenes* | 31 | 2,922,836 | 12.5877s
 *Salmonella enterica* | 23 | 4,966,894 | 19.2441s
+
+### Aligning samples from merged files against a reference (ska map)
+
+Species | Reference | Reference Size | # samples | # kmers | Time Taken
+------- |-----------|----------------| ----------|---------|------------
+*Staphylococcus aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 22.42s
+*Campylobacter jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 
+*Escherichia coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |  
+*Listeria monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 
+*Salmonella enterica* | | | 23 | 4,966,894 | 
