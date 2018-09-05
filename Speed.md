@@ -1,6 +1,6 @@
 ## Speed (timings based on a 2.1 GHz AMD Opteron Processor)
 
-### Creating split kmer files from fasta files
+### Creating split kmer files from fasta files (ska fasta)
 
 Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
@@ -10,7 +10,7 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 *Listeria monocytogenes* | |  | 
 *Salmonella enterica* | |  | 
 
-### Creating split kmer files from fastq files
+### Creating split kmer files from fastq files (ska fastq)
 
 Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Mean Time Taken
 ----------------------- |----|-------------| ---------------| -------|-------
@@ -20,7 +20,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 *Listeria monocytogenes* | 31 |  | 
 *Salmonella enterica* | 23 | 3,665,520 | | 239.31s | 118.14s
 
-### Merging split kmer files
+### Merging split kmer files (ska merge)
 
 Species | # Files | Mean # kmers | Time Taken
 ------- |---------|------------| --------------
