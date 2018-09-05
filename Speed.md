@@ -27,7 +27,7 @@ Species | # Files | Mean # kmers | Time Taken
 *Staphylococcus aureus* | 65 | 2,761,345 | 120.62s
 *Campylobacter jejuni* | 22 | 1,680,619 | 29.962s
 *Escherichia coli* | 9 | 5,116,311 | 41.0218s
-*Listeria monocytogenes* | 31 |  | 
+*Listeria monocytogenes* | 31 |  | 44.3353s
 *Salmonella enterica* | 23 | 4,660,457 | 54.3883s
 
 ### Aligning samples from merged files (ska align)
@@ -37,5 +37,5 @@ Species | # samples | # kmers | Time Taken
 *Staphylococcus aureus* | 65 | 7,256,936 | 37.3134s
 *Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
-*Listeria monocytogenes* | 31 |  | 
+*Listeria monocytogenes* | 31 | 2,922,836 | 
 *Salmonella enterica* | 23 | 4,966,894 | 19.2441s
