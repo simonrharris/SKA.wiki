@@ -20,7 +20,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 
 Species | # Files | Mean # kmers | Time Taken
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 |  | 
+*Staphylococcus aureus* | 65 | 2,761,345 | 120.62s
 *Campylobacter jejuni* | 22 | 1,680,619 | 29.962s
 *Escherichia coli* | 9 | 5,116,311 | 41.0218s
 
@@ -28,6 +28,6 @@ Species | # Files | Mean # kmers | Time Taken
 
 Species | # samples | # kmers | Time Taken
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 | 7,256,936 | 
+*Staphylococcus aureus* | 65 | 7,256,936 | 37.3134s
 *Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
