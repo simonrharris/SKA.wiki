@@ -37,5 +37,5 @@ Species | # samples | # kmers | Maximum Memory
 *Staphylococcus aureus* | 65 | 7,256,936 | 1,396Mb
 *Campylobacter jejuni* | 22 | 2,702,560 | 176Mb
 *Escherichia coli* | 9 | 5,265,848 |  153Mb
-*Listeria monocytogenes* | 31 | 2,922,836 | 
+*Listeria monocytogenes* | 31 | 2,922,836 | 202Mb
 *Salmonella enterica* | 23 | 4,966,894 | 192Mb
