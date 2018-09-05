@@ -28,4 +28,4 @@ Species | # Files | Mean # kmers | Merged File Size
 *Campylobacter jejuni* | 22 | 1,680,619 | 29Mb
 *Escherichia coli* | 9 | 5,116,311 |  56Mb
 *Listeria monocytogenes* | 31 |  | 
-*Salmonella enterica* | 23 | 4,660,457 | 
+*Salmonella enterica* | 23 | 4,660,457 | 53Mb
