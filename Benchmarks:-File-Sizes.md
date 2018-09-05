@@ -1,6 +1,6 @@
 ## File sizes
 
-### Split kmer files from fasta references (ska fasta)
+### Creating split kmer files from fasta references (ska fasta)
 
 Species | Accession Number | Number of Contigs | Genome Length | File size
 ------- |---------------- | ----------------- | ------------- | ----------
