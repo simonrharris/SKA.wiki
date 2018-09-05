@@ -37,5 +37,5 @@ Species | # samples | # kmers | Time Taken
 *Staphylococcus aureus* | 65 | 7,256,936 | 37.3134s
 *Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
 *Escherichia coli* | 9 | 5,265,848 | 14.0635s
-*Listeria monocytogenes* | 31 | 2,922,836 | 
+*Listeria monocytogenes* | 31 | 2,922,836 | 12.5877s
 *Salmonella enterica* | 23 | 4,966,894 | 19.2441s
