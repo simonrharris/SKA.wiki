@@ -2,11 +2,13 @@
 
 ### Split kmer files from fasta references (ska fasta)
 
-|Species | Accession Number | Number of Contigs | Genome Length | File size
-|------- |---------------- | ----------------- | ------------- | ----------
-|*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 30Mb
-|*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 17Mb
-|*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 54Mb
+Species | Accession Number | Number of Contigs | Genome Length | File size
+------- |---------------- | ----------------- | ------------- | ----------
+*Staphylococcus aureus* | HE681097 | 1 | 2,832,299 | 30Mb
+*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 17Mb
+*Escherichia coli* | GCA_000703365.1 | 7 | 5,412,686 | 54Mb
+*Listeria monocytogenes* |  |  | | 
+*Salmonella enterica* |  |  | | 
 
 ### Creating split kmer files from fastq files (ska fastq)
 
@@ -15,6 +17,8 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 30Mb | 30Mb
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 20Mb | 18Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 55Mb | 54Mb
+*Listeria monocytogenes* | 31 |  | | 
+*Salmonella enterica* | 23 |  | | 
 
 ### Merging split kmer files (ska merge)
 
