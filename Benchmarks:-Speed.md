@@ -5,11 +5,11 @@ All timings based on a 2.1 GHz AMD Opteron Processor. Other processors have been
 
 Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
-*Staphylococcus aureus* | HE681097 | 1 | 2,832,299 | 5.26336s
-*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.69554s
-*Escherichia coli* | GCA_000703365.1 | 7 | 5,412,686 | 10.0646s
-*Listeria monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 | 5.63315s
-*Salmonella enterica* | |  | 
+*S. aureus* | HE681097 | 1 | 2,832,299 | 5.26336s
+*C.r jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.69554s
+*E. coli* | GCA_000703365.1 | 7 | 5,412,686 | 10.0646s
+*L. monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 | 5.63315s
+*S. enterica* | |  | 
 
 ### Creating split kmer files from fastq files (ska fastq)
 
