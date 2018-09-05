@@ -7,6 +7,8 @@
 |*Staphylococcus aureus* | HE681097 | 1 | 2832299 | 197Mb
 |*Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 168Mb
 |*Escherichia coli* | GCA_000703365.1 | 7 | 5412686 | 169Mb
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Creating split kmer files from fastq files
 
@@ -15,6 +17,8 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean M
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 595Mb | 378Mb
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 1075Mb | 662Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 899Mb | 779Mb
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Merging split kmer files
 
@@ -23,6 +27,8 @@ Species | # Files | Mean # kmers | Maximum Memory
 *Staphylococcus aureus* | 65 | 2,761,345 | 1147Mb
 *Campylobacter jejuni* | 22 | 1,680,619 | 154Mb
 *Escherichia coli* | 9 | 5,116,311 | 794Mb
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
 
 ### Aligning samples from merged files (ska align)
 
@@ -31,3 +37,5 @@ Species | # samples | # kmers | Maximum Memory
 *Staphylococcus aureus* | 65 | 7,256,936 | 1396Mb
 *Campylobacter jejuni* | 22 | 2,702,560 | 176Mb
 *Escherichia coli* | 9 | 5,265,848 |  153Mb
+*Listeria monocytogenes* | 31 |  | 
+*Salmonella enterica* | 23 |  | 
