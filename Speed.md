@@ -10,8 +10,8 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 
 ### Creating split kmer files from fastq files
 
-Species | # Paired Files | Total # Reads | Total # Bases | Total Time Taken | Mean Time Taken Per Pair Of Files | Median Time Taken
+Species | # Paired Files | Mean # Reads | Mean # Bases | Mean Time Taken Per Pair Of Files | Median Time Taken
 ----------------------- |----|-------------| ---------------| -------|-------|-------
-*Staphylococcus aureus* | 65 | 104,584,914 | 14,499,545,426 | 5,940s | 91.39s |
-*Campylobacter jejuni* | 22 | 19,105,564 |  | 1,306.9s | 145.21s |
-*Escherichia coli* | 9 | 19,105,564 |  | 1,306.9s | 145.21s
+*Staphylococcus aureus* | 65 | 1,608,999 | 14,499,545,426 | 91.39s |
+*Campylobacter jejuni* | 22 | 3,361,254 |  | 145.21s |
+*Escherichia coli* | 9 | 2,122,840 |  | 145.21s
