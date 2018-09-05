@@ -15,16 +15,16 @@
 Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Memory | Mean Memory
 ----------------------- |----|-------------| ---------------| -------|-------
 *Staphylococcus aureus* | 65 | 1,608,999 | 223,069,930 | 595Mb | 378Mb
-*Campylobacter jejuni* | 22 | 3,361,254 |  | 1075Mb | 662Mb
+*Campylobacter jejuni* | 22 | 3,361,254 |  | 1,075Mb | 662Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 899Mb | 779Mb
 *Listeria monocytogenes* | 31 |  | 
-*Salmonella enterica* | 23 | 3,665,520 |  | 1050Mb | 725Mb
+*Salmonella enterica* | 23 | 3,665,520 |  | 1,050Mb | 725Mb
 
 ### Merging split kmer files (ska merge)
 
 Species | # Files | Mean # kmers | Maximum Memory
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 | 2,761,345 | 1147Mb
+*Staphylococcus aureus* | 65 | 2,761,345 | 1,147Mb
 *Campylobacter jejuni* | 22 | 1,680,619 | 154Mb
 *Escherichia coli* | 9 | 5,116,311 | 794Mb
 *Listeria monocytogenes* | 31 |  | 
@@ -34,7 +34,7 @@ Species | # Files | Mean # kmers | Maximum Memory
 
 Species | # samples | # kmers | Maximum Memory
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 | 7,256,936 | 1396Mb
+*Staphylococcus aureus* | 65 | 7,256,936 | 1,396Mb
 *Campylobacter jejuni* | 22 | 2,702,560 | 176Mb
 *Escherichia coli* | 9 | 5,265,848 |  153Mb
 *Listeria monocytogenes* | 31 |  | 
