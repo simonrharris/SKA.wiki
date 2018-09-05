@@ -1,4 +1,4 @@
-[[https://github.com/simonrharris/SKA/blob/master/images/ska.png|alt=One step beyond]]
+![One Step Beyond](https://github.com/simonrharris/SKA/blob/master/images/ska.png)
 ## Introduction
 
 SKA (Split Kmer Analysis) is a toolkit for prokaryotic (and any other small, haploid) DNA sequence analysis using split kmers. A split kmer is a pair of kmers in a DNA sequence that are separated by a single base. Split kmers allow rapid comparison and alignment of conserved, small genomes, so are particularly suited for bacterial pathogen surveillance or outbreak investigations.  SKA can produce split kmer files from fasta format assemblies or directly from fastq format read sequences, align them with or without a reference sequence, compute pairwise distances, identify clusters and provide various comparison and summary statistics. Currently all testing has been carried out on high-quality Illumina read data, so results for other platforms may vary.
