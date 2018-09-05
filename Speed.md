@@ -2,7 +2,7 @@
 
 ### Creating split kmer files from fasta files
 
-Species | Accession # | # Contigs | Genome Length | Time Taken
+Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
 *Staphylococcus aureus* | HE681097 | 1 | 2832299 | 5.12003s
 *Campylobacter jejuni* | GCA_001879185.1 | 16 | 1629708 | 3.17794s
