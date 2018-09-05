@@ -6,7 +6,7 @@ All timings based on a 2.1 GHz AMD Opteron Processor. Other processors have been
 Species | Accession # | # Contigs | Total Length | Time Taken
 ------- |---------------- | ----------------- | ------------- | ----------
 *S. aureus* | HE681097 | 1 | 2,832,299 | 5.26336s
-*C.r jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.69554s
+*C. jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 2.69554s
 *E. coli* | GCA_000703365.1 | 7 | 5,412,686 | 10.0646s
 *L. monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 | 5.63315s
 *S. enterica* | |  | 
@@ -25,28 +25,28 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 
 Species | # Files | Mean # kmers | Time Taken
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 | 2,761,345 | 120.62s
-*Campylobacter jejuni* | 22 | 1,680,619 | 29.962s
-*Escherichia coli* | 9 | 5,116,311 | 41.0218s
-*Listeria monocytogenes* | 31 | 2,901,968 | 44.3353s
-*Salmonella enterica* | 23 | 4,660,457 | 54.3883s
+*S. aureus* | 65 | 2,761,345 | 120.62s
+*C. jejuni* | 22 | 1,680,619 | 29.962s
+*E. coli* | 9 | 5,116,311 | 41.0218s
+*L. monocytogenes* | 31 | 2,901,968 | 44.3353s
+*S. enterica* | 23 | 4,660,457 | 54.3883s
 
 ### Aligning samples from merged files (ska align)
 
 Species | # samples | # kmers | Time Taken
 ------- |---------|------------| --------------
-*Staphylococcus aureus* | 65 | 7,256,936 | 37.3134s
-*Campylobacter jejuni* | 22 | 2,702,560 | 10.2949s
-*Escherichia coli* | 9 | 5,265,848 | 14.0635s
-*Listeria monocytogenes* | 31 | 2,922,836 | 12.5877s
-*Salmonella enterica* | 23 | 4,966,894 | 19.2441s
+*S. aureus* | 65 | 7,256,936 | 37.3134s
+*C. jejuni* | 22 | 2,702,560 | 10.2949s
+*E. coli* | 9 | 5,265,848 | 14.0635s
+*L. monocytogenes* | 31 | 2,922,836 | 12.5877s
+*S. enterica* | 23 | 4,966,894 | 19.2441s
 
 ### Aligning samples from merged files against a reference (ska map)
 
 Species | Reference | Reference Size | # samples | # kmers | Time Taken
 ------- |-----------|----------------| ----------|---------|------------
-*Staphylococcus aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 22.42s
-*Campylobacter jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 
-*Escherichia coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |  
-*Listeria monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 
-*Salmonella enterica* | | | 23 | 4,966,894 | 
+*S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 22.42s
+*C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 
+*E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |  
+*L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 
+*S. enterica* | | | 23 | 4,966,894 | 
