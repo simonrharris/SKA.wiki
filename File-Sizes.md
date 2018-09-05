@@ -18,7 +18,7 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 *Campylobacter jejuni* | 22 | 3,361,254 |  | 20Mb | 18Mb
 *Escherichia coli* | 9 | 2,122,840 |  | 55Mb | 54Mb
 *Listeria monocytogenes* | 31 | 3,554,013 | | 31Mb | 31Mb 
-*Salmonella enterica* | 23 | 3,718,126 |  | 49Mb | 51Mb
+*Salmonella enterica* | 23 | 3,718,126 |  | 51Mb | 49Mb
 
 ### Merging split kmer files (ska merge)
 
