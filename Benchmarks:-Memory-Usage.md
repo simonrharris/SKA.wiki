@@ -4,21 +4,21 @@
 
 Species | Accession Number | # Contigs | Genome Length | Memory Used
 ------- |---------------- | ----------------- | ------------- | ----------
-*S. aureus* | HE681097 | 1 | 2,832,299 |
-*C. jejuni* | GCA_001879185.1 | 16 | 1,629,708 |
-*E. coli* | GCA_000703365.1 | 7 | 5,412,686 |
-*L. monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 |
-*S. enterica* | GCA_000439415.1 | 2 | 4,808,805 |
+*S. aureus* | HE681097 | 1 | 2,832,299 | 418Mb
+*C. jejuni* | GCA_001879185.1 | 16 | 1,629,708 | 244Mb
+*E. coli* | GCA_000703365.1 | 7 | 5,412,686 | 743Mb
+*L. monocytogenes* | GCA_001257675.1 | 39 | 2,905,183 | 422Mb
+*S. enterica* | GCA_000439415.1 | 2 | 4,808,805 | 704Mb
 
 ### Creating split kmer files from fastq files (ska fastq)
 
 Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memory
 ----------------------- |----|-------------| ---------------| -------|-------
-*S. aureus* | 65 | 1,608,999 | 223,069,930 | 595Mb |
-*C. jejuni* | 22 | 3,361,254 |  | 1,075Mb |
-*E. coli* | 9 | 2,122,840 |  | 899Mb |
-*L. monocytogenes* | 31 | 3,554,013 | | 639Mb |
-*S. enterica* | 23 | 3,665,520 |  | 1,050Mb |
+*S. aureus* | 65 | 1,608,999 | 223,069,930 |  |
+*C. jejuni* | 22 | 3,361,254 |  |  |
+*E. coli* | 9 | 2,122,840 |  |  |
+*L. monocytogenes* | 31 | 3,554,013 | |  |
+*S. enterica* | 23 | 3,665,520 |  |  |
 
 ### Merging split kmer files (ska merge)
 
@@ -36,7 +36,7 @@ Species | # Files | Mean # kmers | Max Memory
 Species | # samples | # kmers | Max Memory
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 7,256,936 |
-*S. aureus* outbreak | 45 | 2,788,637 |
+*S. aureus* outbreak | 45 | 2,788,637 | 502Mb
 *C. jejuni* | 22 | 2,702,560 |
 *E. coli* | 9 | 5,265,848 | 
 *L. monocytogenes* | 31 | 2,922,836 |
@@ -47,7 +47,7 @@ Species | # samples | # kmers | Max Memory
 Species | Reference | Reference Size | # samples | # kmers | Max Memory
 ------- |-----------|----------------| ----------|---------|------------
 *S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 |
-*S. aureus* outbreak | HE681097 | 2.8Mb | 45 | 2,788,637 |
+*S. aureus* outbreak | HE681097 | 2.8Mb | 45 | 2,788,637 | 564Mb
 *C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 |
 *E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 |
