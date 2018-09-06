@@ -36,7 +36,7 @@ For all clusters comprising two or more samples a [[samples file|Common output f
 
 # Dot file
 
-A graph connecting samples using the cutoffs defined by the user is output and can be visualised along with the clusters.txt file in [MicroReact](https://www.microreact.org/upload).
+A graph connecting samples using the cutoffs defined by the user is output and can be visualised along with the clusters.txt file in [MicroReact](https://www.microreact.org/upload). By default samples are only included in the dot file if they appear in a cluster of two or more samples. However, to include all samples in the file, use the -S flag.
 
 ## Usage
 ```
