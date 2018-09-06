@@ -16,9 +16,9 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memor
 ----------------------- |----|-------------| ---------------| -------|-------
 *S. aureus* | 65 | 1,608,999 | 223,069,930 |  |
 *C. jejuni* | 22 | 3,361,254 |  |  |
-*E. coli* | 9 | 2,122,840 |  |  |
-*L. monocytogenes* | 31 | 3,554,013 | |  |
-*S. enterica* | 23 | 3,665,520 |  |  |
+*E. coli* | 9 | 2,122,840 |  | 958Mb | 833Mb
+*L. monocytogenes* | 31 | 3,554,013 | | 686Mb | 510Mb
+*S. enterica* | 23 | 3,665,520 |  | 1,116Mb | 777Mb
 
 ### Merging split kmer files (ska merge)
 
