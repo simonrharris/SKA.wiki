@@ -1,12 +1,13 @@
 # Benchmarking Data
 
 The raw sequence data used in the benchmarks in this wiki are from two sources.
-1) 65 *Staphylococcus aureus* samples from [Harris, SR et al. 2012. Whole-genome sequencing for analysis of an outbreak of meticillin-resistant Staphylococcus aureus: a descriptive study. The Lancet Infectious Diseases, Volume 13, Issue 2, pages 130 - 136](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2812%2970268-2/abstract?code=lancet-site)
+1) 65 *Staphylococcus aureus* samples from [Harris, SR et al. 2012. Whole-genome sequencing for analysis of an outbreak of meticillin-resistant Staphylococcus aureus: a descriptive study. The Lancet Infectious Diseases, Volume 13, Issue 2, pages 130 - 136](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2812%2970268-2/abstract?code=lancet-site). The 65 samples in this dataset include some diverse samples. To illustrate the improvements in speed, memory usage and file size when applying SKA to outbreak data, analyses of 45 of the samples, which were deemed part of an outbreak, are also presented separately.
 2) 22 *Campylobacter jejuni*, 9 *Escherichia coli*, 31 *Listeria monocytogenes* and 23 *Salmonella enterica* from [Timme RE et al. 2017. Benchmark datasets for phylogenomic pipeline validation, applications for foodborne pathogen surveillance. PeerJ, Volume 5, pages e3893](https://peerj.com/articles/3893/). Data available on [github](https://github.com/WGS-standards-and-analysis/datasets)
 
 ## Accession Numbers
 
 ### *Staphylococcus aureus*
+All samples
 ```
 ERR070033  ERR070043  ERR072250  ERR124434  ERR128712  ERR131801  ERR131811
 ERR070034  ERR070044  ERR072251  ERR124435  ERR128713  ERR131802  ERR131812
@@ -18,6 +19,16 @@ ERR070039  ERR072246  ERR124430  ERR128708  ERR128718  ERR131807
 ERR070040  ERR072247  ERR124431  ERR128709  ERR128719  ERR131808
 ERR070041  ERR072248  ERR124432  ERR128710  ERR128720  ERR131809
 ERR070042  ERR072249  ERR124433  ERR128711  ERR131800  ERR131810
+```
+Outbreak samples
+```
+ERR070033 ERR070043 ERR072247 ERR124434 ERR128712 ERR128719 ERR131813
+ERR070034 ERR070044 ERR108054 ERR124435 ERR128713 ERR128720 ERR131814
+ERR070036 ERR070045 ERR124429 ERR128707 ERR128714 ERR131808 ERR131815
+ERR070038 ERR070046 ERR124430 ERR128708 ERR128715 ERR131809
+ERR070039 ERR070047 ERR124431 ERR128709 ERR128716 ERR131810
+ERR070040 ERR070048 ERR124432 ERR128710 ERR128717 ERR131811
+ERR070042 ERR072246 ERR124433 ERR128711 ERR128718 ERR131812
 ```
 
 ### *Campylobacter jejuni*
