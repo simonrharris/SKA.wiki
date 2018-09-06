@@ -57,4 +57,5 @@ Options:
 -s <int>	SNP cutoff for defining clusters. Isolates will be clustered 
 		if they are separated by fewer than this number of SNPs and 
 		pass the identity cutoff. [Default = 20]
+-S 		Include singletons in dot file
 ```
