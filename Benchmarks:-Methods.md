@@ -1,4 +1,4 @@
-## SKA commands used for benchmark tests
+# SKA commands used for benchmark tests
 
 ### SKA fasta
 `ska fasta <input fasta file>`
@@ -15,7 +15,7 @@
 ### SKA map
 `SKA map -r <reference fasta file> merged.skf`
 
-## Benchmarking methods
+# Benchmarking methods
 
 Timings were done using the duration function using high resolution clock time points from the c++ chrono library. This timing is reported by SKA for many of the functions it performs.
 
