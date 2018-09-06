@@ -26,6 +26,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Me
 Species | # Files | Mean # kmers | Time Taken
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 2,761,345 | 120.62s
+*S. aureus* outbreak | 45 | 2,788,637 | 62.53s
 *C. jejuni* | 22 | 1,680,619 | 29.96s
 *E. coli* | 9 | 5,116,311 | 41.022s
 *L. monocytogenes* | 31 | 2,901,968 | 44.34s
@@ -36,6 +37,7 @@ Species | # Files | Mean # kmers | Time Taken
 Species | # samples | # kmers | Time Taken
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 7,256,936 | 37.31s
+*S. aureus* outbreak | 45 | 2,788,637 |
 *C. jejuni* | 22 | 2,702,560 | 10.29s
 *E. coli* | 9 | 5,265,848 | 14.06s
 *L. monocytogenes* | 31 | 2,922,836 | 12.59s
@@ -46,6 +48,7 @@ Species | # samples | # kmers | Time Taken
 Species | Reference | Reference Size | # samples | # kmers | Time Taken
 ------- |-----------|----------------| ----------|---------|------------
 *S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 21.26s
+*S. aureus* outbreak | HE681097 | 2.8Mb | 45 | 2,788,637 |
 *C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 8.02s
 *E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 | 25.25s
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 15.48s
