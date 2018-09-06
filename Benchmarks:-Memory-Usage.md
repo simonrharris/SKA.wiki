@@ -25,6 +25,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memor
 Species | # Files | Mean # kmers | Max Memory
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 2,761,345 | 1,147Mb
+*S. aureus* outbreak | 45 |  | 424Mb
 *C. jejuni* | 22 | 1,680,619 | 154Mb
 *E. coli* | 9 | 5,116,311 | 794Mb
 *L. monocytogenes* | 31 | 2,901,968 | 441Mb
@@ -35,6 +36,7 @@ Species | # Files | Mean # kmers | Max Memory
 Species | # samples | # kmers | Max Memory
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 7,256,936 | 1,396Mb
+*S. aureus* outbreak | 45 | 2,788,637 |
 *C. jejuni* | 22 | 2,702,560 | 176Mb
 *E. coli* | 9 | 5,265,848 |  153Mb
 *L. monocytogenes* | 31 | 2,922,836 | 202Mb
@@ -45,6 +47,7 @@ Species | # samples | # kmers | Max Memory
 Species | Reference | Reference Size | # samples | # kmers | Max Memory
 ------- |-----------|----------------| ----------|---------|------------
 *S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 | 163Mb
+*S. aureus* outbreak | HE681097 | 2.8Mb | 45 | 2,788,637 | 163Mb
 *C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 182Mb
 *E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 | 179Mb
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 177Mb
