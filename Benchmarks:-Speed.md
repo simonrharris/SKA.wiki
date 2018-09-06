@@ -53,3 +53,14 @@ Species | Reference | Reference Size | # samples | # kmers | Time Taken
 *E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 | 25.25s
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 | 15.48s
 *S. enterica* | GCA_000439415.1 | 4.8Mb | 23 | 4,966,894 | 30.01s
+
+### Pairwise distances and clustering from merged files (ska distance)
+
+Species | # samples | # kmers | Time Taken
+------- |---------|------------| --------------
+*S. aureus* | 65 | 7,256,936 | 38.65s
+*S. aureus* outbreak | 45 | 2,788,637 | 9.03s
+*C. jejuni* | 22 | 2,702,560 | 8.22s
+*E. coli* | 9 | 5,265,848 | 13.24s
+*L. monocytogenes* | 31 | 2,922,836 | 8.51s
+*S. enterica* | 23 | 4,966,894 | 15.71s
