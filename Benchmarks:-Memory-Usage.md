@@ -22,14 +22,14 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memor
 
 ### Merging split kmer files (ska merge)
 
-Species | # Files | Mean # kmers | Max Memory
-------- |---------|------------| --------------
-*S. aureus* | 65 | 2,761,345 |
-*S. aureus* outbreak | 45 |  | 489Mb
-*C. jejuni* | 22 | 1,680,619 |
-*E. coli* | 9 | 5,116,311 |
-*L. monocytogenes* | 31 | 2,901,968 |
-*S. enterica* | 23 | 4,660,457 |
+Species | # Files | Mean # kmers | # Merged kmers | Max Memory
+------- |---------|--------------| ---------------|-----------
+*S. aureus* | 65 | 2,761,345 | 7,256,936 |
+*S. aureus* outbreak | 45 | | 2,788,637  | 489Mb
+*C. jejuni* | 22 | 1,680,619 | 2,702,560 | 461Mb
+*E. coli* | 9 | 5,116,311 | 5,265,848 |
+*L. monocytogenes* | 31 | 2,901,968 | 2,922,836 |
+*S. enterica* | 23 | 4,660,457 | 4,966,894 |
 
 ### Aligning samples from merged files (ska align)
 
@@ -37,7 +37,7 @@ Species | # samples | # kmers | Max Memory
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 7,256,936 |
 *S. aureus* outbreak | 45 | 2,788,637 | 502Mb
-*C. jejuni* | 22 | 2,702,560 |
+*C. jejuni* | 22 | 2,702,560 | 442Mb
 *E. coli* | 9 | 5,265,848 | 
 *L. monocytogenes* | 31 | 2,922,836 |
 *S. enterica* | 23 | 4,966,894 |
@@ -48,7 +48,7 @@ Species | Reference | Reference Size | # samples | # kmers | Max Memory
 ------- |-----------|----------------| ----------|---------|------------
 *S. aureus* | HE681097 | 2.8Mb | 65 | 7,256,936 |
 *S. aureus* outbreak | HE681097 | 2.8Mb | 45 | 2,788,637 | 564Mb
-*C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 |
+*C. jejuni* | GCA_001879185.1 | 1.6Mb | 22 | 2,702,560 | 331Mb
 *E. coli* | GCA_000703365.1 | 5.4Mb | 9 | 5,265,848 |
 *L. monocytogenes* | GCA_001257675.1 | 2.9Mb | 31 | 2,922,836 |
 *S. enterica* |GCA_000439415.1 | 4.8Mb | 23 | 4,966,894 |
