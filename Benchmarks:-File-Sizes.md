@@ -24,7 +24,8 @@ Species | Number of Paired Files | Mean # Reads | Mean # Bases | Maximum File Si
 
 Species | # Files | Mean # kmers | Merged File Size
 ------- |---------|------------| --------------
-*St. aureus* | 65 | 2,761,345 | 77Mb
+*S. aureus* | 65 | 2,761,345 | 77Mb
+*S. aureus* outbreak | 45 |  | 30Mb
 *C. jejuni* | 22 | 1,680,619 | 29Mb
 *E. coli* | 9 | 5,116,311 |  56Mb
 *L. monocytogenes* | 31 | 2,922,836 | 86Mb
