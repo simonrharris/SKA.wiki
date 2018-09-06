@@ -1,7 +1,7 @@
 ## SKA commands used for benchmark tests
 
 ### SKA fasta
-``ska fasta <input fasta file>
+`ska fasta <input fasta file>
 
 ### SKA fastq
 ska fastq <input fastq file 1> <input fastq file 2>
