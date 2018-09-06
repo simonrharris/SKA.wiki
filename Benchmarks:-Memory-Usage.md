@@ -25,7 +25,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memor
 Species | # Files | Mean # kmers | # Merged kmers | Max Memory
 ------- |---------|--------------| ---------------|-----------
 *S. aureus* | 65 | 2,761,345 | 7,256,936 | 1,197Mb
-*S. aureus* outbreak | 45 | | 2,788,637  | 489Mb
+*S. aureus* outbreak | 45 | 2,761,896 | 2,788,637  | 489Mb
 *C. jejuni* | 22 | 1,680,619 | 2,702,560 | 461Mb
 *E. coli* | 9 | 5,116,311 | 5,265,848 | 982Mb
 *L. monocytogenes* | 31 | 2,901,968 | 2,922,836 | 542Mb
