@@ -7,7 +7,7 @@
 `ska fastq <input fastq file 1> <input fastq file 2>`
 
 ### SKA merge
-`ska merge *.skf`
+`ska merge <list of skf files to merge>`
 
 ### SKA align
 `ska align merged.skf`
