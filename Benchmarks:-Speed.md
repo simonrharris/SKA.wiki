@@ -16,10 +16,10 @@ Species | Accession # | # Contigs | Total Length | Time Taken
 Species | # Paired Files | Mean # Reads | Mean # Bases | Maximum Time Taken | Mean Time Taken
 ----------------------- |----|-------------| ---------------| -------|-------
 *S. aureus* | 65 | 1,608,999 | 223,069,930 | 370.96 | 98.33s
-*C. jejuni* | 22 | 3,361,254 |  | 438.17s | 271.35s
-*E. coli* | 9 | 2,122,840 |  | 266.39s | 145.21s
-*L. monocytogenes* | 31 | 3,554,013 | | 362.34s | 184.29s
-*S. enterica* | 23 | 3,665,520 | | 239.31s | 118.14s
+*C. jejuni* | 22 | 3,361,254 | 657,706,314 | 438.17s | 271.35s
+*E. coli* | 9 | 2,122,840 | 356,661,903 | 266.39s | 145.21s
+*L. monocytogenes* | 31 | 1,777,006 | 380,854,631 | 362.34s | 184.29s
+*S. enterica* | 23 | 1,859,063 | 278,574,418 | 239.31s | 118.14s
 
 ### Merging split kmer files (ska merge)
 
