@@ -16,7 +16,7 @@ Species | # Paired Files | Mean # Reads | Mean # Bases | Max Memory | Mean Memor
 ----------------------- |----|-------------| ---------------| -------|-------
 *S. aureus* | 65 |  |  |  |
 *C. jejuni* | 22 |  |  |  |
-*E. coli* | 9 |  |  | 958Mb | 833Mb
+*E. coli* | 9 | 2,122,840 | 356,661,903 | 958Mb | 833Mb
 *L. monocytogenes* | 31 | 1,777,006 | 380,854,631 | 686Mb | 510Mb
 *S. enterica* | 23 |  |  | 1,116Mb | 777Mb
 
