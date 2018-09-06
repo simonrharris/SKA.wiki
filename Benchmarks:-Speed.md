@@ -37,7 +37,7 @@ Species | # Files | Mean # kmers | Time Taken
 Species | # samples | # kmers | Time Taken
 ------- |---------|------------| --------------
 *S. aureus* | 65 | 7,256,936 | 37.31s
-*S. aureus* outbreak | 45 | 2,788,637 |
+*S. aureus* outbreak | 45 | 2,788,637 | 16.30s
 *C. jejuni* | 22 | 2,702,560 | 10.29s
 *E. coli* | 9 | 5,265,848 | 14.06s
 *L. monocytogenes* | 31 | 2,922,836 | 12.59s
