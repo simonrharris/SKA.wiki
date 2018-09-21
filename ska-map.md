@@ -11,6 +11,8 @@ By default this command fills bases in the output alignment with the middle base
 
 Aligned split kmers can be output to a file using the -v flag. This can be useful to allow annotation of variant kmers using [[ska annotate|ska annotate]].
 
+The -c flag tells SKA that all contigs in the reference fasta file are circular, which allows mapping up to the ends of the contigs by mapping across the two ends of each sequence.
+
 During the alignment process, SKA attempts to estimate the number of alignments for each sample that may have been missed due to multiple variants occurring within a single kmer length. This number is supposed to be a rough guide to whether SKA is providing complete results or not. For alignments of of samples that are very similar to the reference sequence, the expected number of missed alignments will be small (and probably overestimated in many cases), but for samples that are very diverse from the reference, many alignments would be missed. **SKA map is not recommended for analysis of diverse samples**. SKA map also prints the percentage of the reference genome covered by aligned kmers. Together with the estimate of missed alignments, this can be used to assess the quality of the alignment.
 
 ## Usage
@@ -19,6 +21,7 @@ ska map [options] <split kmer files>
 
 Options:
 -a <file>	Map all bases of kmers (Default = just map middle base).
+-c		Treat all reference contigs as circular.
 -h		Print this help.
 -f <file>	File of split kmer file names. These will be added to or 
 		used as an alternative input to the list provided on the 
