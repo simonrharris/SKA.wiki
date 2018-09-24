@@ -9,6 +9,8 @@ The -k flag allows the user to print the aligned split kmers to file. This could
 
 During the alignment process, SKA attempts to estimate the number of alignments that may have been missed due to multiple variants occurring within a single kmer length. This number is supposed to be a rough guide to whether SKA is providing complete results or not. For alignments of small numbers of closely-related samples the expected number of missed alignments will be small (and probably overestimated in many cases), but for diverse samples or large numbers of samples (where the total number of variant sites becomes high), many alignments would be missed. **SKA align is not recommended for analysis of diverse samples**.
 
+**Please note that the order of sites in the output of SKA align is not genome order. Therefore, the alignment is not suitable as an input into methods such as Gubbins or ClonalFrameML which identify regions affected by recombination using SNP density.** Until we implement a method for sorting the output by genome position, please consider SKA map or other mapping software to produce input for these methods.
+
 ## Usage
 ```
 ska align [options] <split kmer files>
