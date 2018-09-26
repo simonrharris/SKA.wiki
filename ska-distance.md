@@ -17,8 +17,8 @@ File 1 | The name of the first split kmer file being compared
 File 2 | The name of the first split kmer file being compared
 Matches | Number of split kmers found in both files where the middle base is an A, C, G or T and matches between files
 Mismatches | Number of split kmers found in only one of the files
-Jaccard Index | Ratio of split kmers found in both files to the total found in the two files matches/(matches+mismatches)
-Mash-like distance | A distance based on the [Mash distance calculation](https://mash.readthedocs.io/en/latest/distances.html) using the Jaccard Index above
+Jaccard Index | Ratio of split kmers found in both files to the total found in the two files: matches/(matches+mismatches)
+Mash-like distance | A distance based on the [Mash distance calculation](https://mash.readthedocs.io/en/latest/distances.html) using the Jaccard Index (j) above: (-1/(2k+1))*ln(2J/(1+j)) for 0<J≤1. 1 for J=0.
 SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
 SNP distance | The ratio of SNPs to matches
 
