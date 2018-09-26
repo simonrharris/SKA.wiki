@@ -21,7 +21,6 @@ Jaccard Index | Ratio of split kmers found in both files to the total found in t
 Mash-like distance | A distance based on the [Mash distance calculation (https://mash.readthedocs.io/en/latest/distances.html) using the Jaccard Index above
 SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
 SNP distance | The ratio of SNPs to matches
-Ns | Number of split kmers found in both files where the middle base is an N in at least one of the files
 
 # Clusters.txt output columns
 
