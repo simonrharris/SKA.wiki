@@ -15,11 +15,11 @@ Column | Description
 ------ | ------------------------------------------------
 Sample 1 | The name of the first sample being compared
 Sample 2 | The name of the first sample being compared
-Matches | Number of split kmers found in both files where the middle base is an A, C, G or T and matches between files
-Mismatches | Number of split kmers found in only one of the files
-Jaccard Index | Ratio of split kmers found in both files to the total found in the two files: matches/(matches+mismatches)
+Matches | Number of split kmers found in both samples where the middle base is an A, C, G or T and matches between samples
+Mismatches | Number of split kmers found in only one of the samples
+Jaccard Index | Ratio of split kmers found in both samples to the total found in the two samples: matches/(matches+mismatches)
 Mash-like distance | A distance based on the [Mash distance calculation](https://mash.readthedocs.io/en/latest/distances.html) using the Jaccard Index (j) above and the split kmer length (k): (-1/(2k+1))*ln(2j/(1+j)) for 0<j≤1 or 1 for j=0
-SNPs | Number of split kmers found in both files where the middle base is an A, C, G or T but differs between files
+SNPs | Number of split kmers found in both samples where the middle base is an A, C, G or T but differs between files
 SNP distance | The ratio of SNPs to matches: SNPs/matches
 
 # Clusters.txt output columns
