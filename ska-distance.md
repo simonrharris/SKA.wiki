@@ -13,8 +13,8 @@ and
 
 Column | Description
 ------ | ------------------------------------------------
-File 1 | The name of the first split kmer file being compared
-File 2 | The name of the first split kmer file being compared
+Sample 1 | The name of the first sample being compared
+Sample 2 | The name of the first sample being compared
 Matches | Number of split kmers found in both files where the middle base is an A, C, G or T and matches between files
 Mismatches | Number of split kmers found in only one of the files
 Jaccard Index | Ratio of split kmers found in both files to the total found in the two files: matches/(matches+mismatches)
