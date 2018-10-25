@@ -75,6 +75,7 @@ SKA includes several subcommands to carry out a number of different analysis tas
 * [[distance|ska distance]]: Calculate pairwise distances and cluster isolates from a set of split kmer files
 * [[fasta|ska fasta]]: Create a split kmer file from one or more fasta files
 * [[fastq|ska fastq]]: Create a split kmer file from one or more fastq files
+* [[humanise|ska humanise]]: Print kmers from a split kmer file in human readable formats
 * [[info|ska info]]: Print some information about one or more kmer files
 * [[map|ska map]]: Align one or more split kmer files against a reference fasta file
 * [[merge|ska merge]]: Merge multiple split kmer files into a single file
