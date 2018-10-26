@@ -1,5 +1,5 @@
 # SKA fastq
-The fastq subcommand creates a [[split kmer file|split kmer files]] from one or more fastq files.
+The fastq subcommand creates a [[split kmer file|Common File Types]] from one or more fastq files.
 
 The command creates a split kmer file containing a single sample with all split kmers from all fastq files provided to it.
 
